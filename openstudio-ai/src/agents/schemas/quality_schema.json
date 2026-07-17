@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Quality Control Output Schema",
+  "type": "object",
+  "required": ["qualityScore", "timestamp", "checks", "recommendations", "retryAction"],
+  "properties": {
+    "qualityScore": { "type": "number", "minimum": 0, "maximum": 1 },
+    "timestamp": { "type": "integer" },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "status", "score", "detail", "responsibleAgent", "retryAction"],
+        "properties": {
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["passed", "warning", "failed"] },
+          "score": { "type": "number", "minimum": 0, "maximum": 1 },
+          "detail": { "type": "string" },
+          "responsibleAgent": { "type": "string" },
+          "retryAction": { "type": "string" }
+        }
+      }
+    },
+    "recommendations": { "type": "array", "items": { "type": "string" } },
+    "retryAction": {
+      "type": "object",
+      "required": ["required", "targetAgent", "action", "reason"],
+      "properties": {
+        "required": { "type": "boolean" },
+        "targetAgent": { "type": "string" },
+        "action": { "type": "string" },
+        "reason": { "type": "string" }
+      }
+    }
+  }
+}

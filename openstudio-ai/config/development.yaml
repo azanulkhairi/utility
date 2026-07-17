@@ -1,0 +1,18 @@
+# OpenStudio AI - Development Configuration
+
+app:
+  debug: true
+
+logging:
+  level: "debug"
+  format: "pretty"
+
+server:
+  port: 3000
+
+cache:
+  defaultTtl: 60000
+
+workflow:
+  maxConcurrentExecutions: 10
+  defaultTimeout: 600000

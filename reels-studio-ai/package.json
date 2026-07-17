@@ -1,0 +1,55 @@
+{
+  "name": "reels-studio-ai",
+  "version": "1.0.0",
+  "description": "Reels Studio AI — Autonomous Facebook Reels & Short-Form Video Production Studio",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "build:watch": "tsc -p tsconfig.build.json --watch",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest --passWithNoTests",
+    "test:unit": "jest --passWithNoTests --testPathPattern=tests/unit",
+    "test:integration": "jest --passWithNoTests --testPathPattern=tests/integration",
+    "test:e2e": "jest --passWithNoTests --testPathPattern=tests/e2e",
+    "lint": "eslint src/ --ext .ts",
+    "lint:fix": "eslint src/ --ext .ts --fix",
+    "clean": "node -e \"const fs=require('fs');['dist','output','cache','temp'].forEach(d=>fs.existsSync(d)&&fs.rmSync(d,{recursive:true,force:true}))\"",
+    "clean:build": "node -e \"const fs=require('fs');['dist','cache','temp'].forEach(d=>fs.existsSync(d)&&fs.rmSync(d,{recursive:true,force:true}))\"",
+    "prebuild": "npm run clean:build",
+    "pipeline": "ts-node src/run.ts",
+    "reels": "ts-node src/run.ts --platform facebook --duration 30 --type reels_motivation --tone energetic --language id",
+    "reels:psychology": "ts-node src/run.ts --platform facebook --duration 30 --type reels_psychology --tone energetic --language id",
+    "reels:finance": "ts-node src/run.ts --platform facebook --duration 30 --type reels_finance --tone inspirational --language id",
+    "reels:parenting": "ts-node src/run.ts --platform facebook --duration 30 --type reels_parenting --tone calm --language id",
+    "reels:60s": "ts-node src/run.ts --platform facebook --duration 60 --type reels_motivation --tone energetic --language id",
+    "reels:facts": "ts-node src/run.ts --platform facebook --duration 60 --type reels_facts --tone energetic --language id",
+    "reels:book": "ts-node src/run.ts --platform facebook --duration 60 --type reels_book --tone inspirational --language id",
+    "reels:opinion": "ts-node src/run.ts --platform facebook --duration 60 --type reels_opinion --tone calm --language id",
+    "reels:mythbust": "ts-node src/run.ts --platform facebook --duration 60 --type reels_mythbust --tone energetic --language id",
+    "generate:ideas": "ts-node generate_ideas.ts"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "js-yaml": "^4.1.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/js-yaml": "^4.0.5",
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.40.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  }
+}

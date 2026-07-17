@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Narrative / Story Output Schema",
+  "type": "object",
+  "required": ["structureType", "title", "logline", "acts", "beats", "emotionalArc", "pacingGuide", "metadata"],
+  "properties": {
+    "structureType": { "type": "string" },
+    "title": { "type": "string" },
+    "logline": { "type": "string" },
+    "acts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "phase", "description", "sections", "emotionalArc", "pacingStrategy", "confidence", "reasoning"],
+        "properties": {
+          "name": { "type": "string" },
+          "phase": { "type": "string" },
+          "description": { "type": "string" },
+          "sections": { "type": "array", "items": { "type": "string" } },
+          "emotionalArc": { "type": "string" },
+          "pacingStrategy": { "type": "string" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "reasoning": { "type": "string" }
+        }
+      }
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "sourceParagraphId", "type", "order", "description", "emotionalIntensity", "pacing", "pacingRationale", "confidence"],
+        "properties": {
+          "id": { "type": "string" },
+          "sourceParagraphId": { "type": "string" },
+          "type": { "type": "string", "enum": ["Hook", "Question", "Problem", "Conflict", "Explanation", "Example", "Evidence", "Metaphor", "Story", "Insight", "Reflection", "Reveal", "CTA"] },
+          "order": { "type": "integer" },
+          "description": { "type": "string" },
+          "emotionalIntensity": { "type": "number", "minimum": 0, "maximum": 100 },
+          "pacing": { "type": "string", "enum": ["slow", "medium", "fast"] },
+          "pacingRationale": { "type": "string" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    },
+    "emotionalArc": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["position", "emotion", "intensity", "description"],
+        "properties": {
+          "position": { "type": "number" },
+          "emotion": { "type": "string" },
+          "intensity": { "type": "number" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "pacingGuide": {
+      "type": "object",
+      "required": ["overallRhythm", "accelerationPoints", "restPoints", "climaxPosition", "recommendedPacing"],
+      "properties": {
+        "overallRhythm": { "type": "string" },
+        "accelerationPoints": { "type": "array", "items": { "type": "number" } },
+        "restPoints": { "type": "array", "items": { "type": "number" } },
+        "climaxPosition": { "type": "number" },
+        "recommendedPacing": { "type": "string" }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "librariesReferenced", "scriptWordCount", "beatCount"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "librariesReferenced": { "type": "array", "items": { "type": "string" } },
+        "scriptWordCount": { "type": "integer" },
+        "beatCount": { "type": "integer" }
+      }
+    }
+  }
+}

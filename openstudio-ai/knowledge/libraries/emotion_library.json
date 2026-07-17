@@ -1,0 +1,439 @@
+{
+  "library": "emotion_library",
+  "version": "1.0.0",
+  "description": "Library mapping emotions to visual, audio, and cinematic elements",
+  "emotions": [
+    {
+      "id": "joy",
+      "name": "Joy",
+      "description": "Light, uplifting, energetic positive emotion",
+      "intensity": "high",
+      "visual": {
+        "colors": ["#FFD700", "#FF6B35", "#FFE135"],
+        "brightness": "high",
+        "saturation": "high",
+        "contrast": "medium",
+        "sharpness": "high"
+      },
+      "camera": {
+        "movements": ["dolly_in", "pan", "handheld_bounce"],
+        "shot_types": ["wide", "close_up"],
+        "stability": "moderate_movement"
+      },
+      "lighting": {
+        "style": "high_key",
+        "temperature": "warm_5600k",
+        "intensity": "bright"
+      },
+      "audio": {
+        "music_genres": ["upbeat_pop", "orchestral_major", "electronic"],
+        "tempo": "fast_120_140bpm",
+        "instruments": ["piano", "strings", "brass", "percussion"]
+      },
+      "pacing": {
+        "edit_speed": "fast",
+        "shot_duration": "short_1_3s",
+        "transition_style": "energetic_cuts"
+      },
+      "transitions": ["cut", "swipe", "zoom_in"],
+      "confidence": 0.95,
+      "reasoning": "Joy universally maps to warm colors, high energy, and dynamic camera work based on cross-cultural filmmaking studies"
+    },
+    {
+      "id": "sadness",
+      "name": "Sadness",
+      "description": "Melancholic, reflective, subdued emotion",
+      "intensity": "medium",
+      "visual": {
+        "colors": ["#4A4A6A", "#6B5B7B", "#3B3B5B", "#7B8B9B"],
+        "brightness": "low",
+        "saturation": "desaturated",
+        "contrast": "soft",
+        "sharpness": "soft"
+      },
+      "camera": {
+        "movements": ["slow_dolly", "slow_pan", "static"],
+        "shot_types": ["medium", "close_up"],
+        "stability": "stable"
+      },
+      "lighting": {
+        "style": "low_key",
+        "temperature": "cool_3200k",
+        "intensity": "dim"
+      },
+      "audio": {
+        "music_genres": ["ambient", "piano_solo", "string_quartet"],
+        "tempo": "slow_40_60bpm",
+        "instruments": ["cello", "piano", "violin", "pad"]
+      },
+      "pacing": {
+        "edit_speed": "slow",
+        "shot_duration": "long_5_10s",
+        "transition_style": "gentle_dissolves"
+      },
+      "transitions": ["dissolve", "fade_to_black", "slow_crossfade"],
+      "confidence": 0.93,
+      "reasoning": "Sadness consistently associated with blue tones, slow pacing, and gentle transitions in cinema studies"
+    },
+    {
+      "id": "excitement",
+      "name": "Excitement",
+      "description": "High energy anticipation, thrill, eagerness",
+      "intensity": "high",
+      "visual": {
+        "colors": ["#FF0000", "#FF4500", "#FFD700", "#00FF00"],
+        "brightness": "high",
+        "saturation": "vibrant",
+        "contrast": "high",
+        "sharpness": "crisp"
+      },
+      "camera": {
+        "movements": ["quick_pan", "crash_zoom", "handheld", "whip_pan"],
+        "shot_types": ["close_up", "extreme_close_up", "wide"],
+        "stability": "dynamic_movement"
+      },
+      "lighting": {
+        "style": "contrast_lighting",
+        "temperature": "mixed",
+        "intensity": "variable"
+      },
+      "audio": {
+        "music_genres": ["electronic", "rock", "orchestral_stabs"],
+        "tempo": "fast_130_160bpm",
+        "instruments": ["drums", "electric_guitar", "synthesizer"]
+      },
+      "pacing": {
+        "edit_speed": "very_fast",
+        "shot_duration": "rapid_1_2s",
+        "transition_style": "quick_cuts"
+      },
+      "transitions": ["cut", "jump_cut", "whip_pan_transition"],
+      "confidence": 0.94,
+      "reasoning": "Excitement drives fast cutting, warm saturated colors, and dynamic camera movement in action sequences"
+    },
+    {
+      "id": "calm",
+      "name": "Calm",
+      "description": "Peaceful, serene, tranquil state",
+      "intensity": "low",
+      "visual": {
+        "colors": ["#87CEEB", "#98FB98", "#D4F1F9", "#E8F5E9"],
+        "brightness": "medium",
+        "saturation": "muted",
+        "contrast": "low",
+        "sharpness": "soft"
+      },
+      "camera": {
+        "movements": ["slow_dolly", "gentle_pan", "static"],
+        "shot_types": ["wide", "extreme_wide"],
+        "stability": "very_stable"
+      },
+      "lighting": {
+        "style": "natural",
+        "temperature": "warm_4800k",
+        "intensity": "soft"
+      },
+      "audio": {
+        "music_genres": ["ambient", "classical", "nature_sounds"],
+        "tempo": "slow_30_50bpm",
+        "instruments": ["piano", "flute", "strings", "ambient_pad"]
+      },
+      "pacing": {
+        "edit_speed": "very_slow",
+        "shot_duration": "long_8_15s",
+        "transition_style": "gentle"
+      },
+      "transitions": ["dissolve", "fade_to_black", "match_cut"],
+      "confidence": 0.96,
+      "reasoning": "Calm is universally represented through nature tones, slow pacing, and wide establishing shots in film"
+    },
+    {
+      "id": "fear",
+      "name": "Fear",
+      "description": "Anxiety, tension, dread, suspense",
+      "intensity": "high",
+      "visual": {
+        "colors": ["#1A1A2E", "#2D2D44", "#0D0D1A", "#4A0000"],
+        "brightness": "very_low",
+        "saturation": "desaturated",
+        "contrast": "high",
+        "sharpness": "grainy"
+      },
+      "camera": {
+        "movements": ["shaky", "slow_creep", "dutch_angle", "push_in"],
+        "shot_types": ["close_up", "extreme_close_up", "over_shoulder"],
+        "stability": "unstable"
+      },
+      "lighting": {
+        "style": "low_key",
+        "temperature": "cool_2800k",
+        "intensity": "dim_shadowy"
+      },
+      "audio": {
+        "music_genres": ["horror_soundtrack", "dark_ambient", "dissonant"],
+        "tempo": "irregular",
+        "instruments": ["strings_staccato", "bass_drone", "percussion_hits"]
+      },
+      "pacing": {
+        "edit_speed": "slow_to_rapid",
+        "shot_duration": "variable",
+        "transition_style": "jarring"
+      },
+      "transitions": ["cut", " smash_cut", "iris_out"],
+      "confidence": 0.92,
+      "reasoning": "Fear relies on darkness, instability, and dissonant audio rooted in evolutionary threat response"
+    },
+    {
+      "id": "awe",
+      "name": "Awe",
+      "description": "Overwhelming wonder, amazement, grandeur",
+      "intensity": "high",
+      "visual": {
+        "colors": ["#FFD700", "#C0C0C0", "#4A90D9", "#FF6B6B"],
+        "brightness": "high_gradual",
+        "saturation": "rich",
+        "contrast": "high",
+        "sharpness": "crisp_detail"
+      },
+      "camera": {
+        "movements": ["slow_reveal", "crane_up", "dolly_out", "orbit"],
+        "shot_types": ["extreme_wide", "wide", "low_angle"],
+        "stability": "smooth"
+      },
+      "lighting": {
+        "style": "dramatic",
+        "temperature": "warm_golden",
+        "intensity": "bright_cresting"
+      },
+      "audio": {
+        "music_genres": ["orchestral", "epic", "choir"],
+        "tempo": "slow_building_60_80bpm",
+        "instruments": ["full_orchestra", "choir", "brass", "timpani"]
+      },
+      "pacing": {
+        "edit_speed": "slow",
+        "shot_duration": "long_5_12s",
+        "transition_style": "sweeping"
+      },
+      "transitions": ["dissolve", "fade_in", "wipe"],
+      "confidence": 0.91,
+      "reasoning": "Awe requires scale, slow revelation, and grand audio to create a sense of overwhelming vastness"
+    },
+    {
+      "id": "anger",
+      "name": "Anger",
+      "description": "Frustration, rage, aggressive energy",
+      "intensity": "high",
+      "visual": {
+        "colors": ["#FF0000", "#8B0000", "#FF4500", "#2F0000"],
+        "brightness": "medium_high",
+        "saturation": "oversaturated_red",
+        "contrast": "extreme",
+        "sharpness": "harsh"
+      },
+      "camera": {
+        "movements": ["rapid_shake", "crash_zoom", "handheld_aggressive"],
+        "shot_types": ["close_up", "extreme_close_up"],
+        "stability": "chaotic"
+      },
+      "lighting": {
+        "style": "hard_lighting",
+        "temperature": "warm_red",
+        "intensity": "harsh"
+      },
+      "audio": {
+        "music_genres": ["heavy_metal", "industrial", "aggressive_orchestral"],
+        "tempo": "fast_140_180bpm",
+        "instruments": ["distorted_guitar", "heavy_drums", "brass_stabs"]
+      },
+      "pacing": {
+        "edit_speed": "very_fast",
+        "shot_duration": "rapid_0_5_1_5s",
+        "transition_style": "abrupt"
+      },
+      "transitions": ["jump_cut", "cut", "smash_cut"],
+      "confidence": 0.93,
+      "reasoning": "Anger maps to red tones, aggressive camera work, and harsh lighting rooted in primal fight response"
+    },
+    {
+      "id": "hope",
+      "name": "Hope",
+      "description": "Optimism, looking forward, positive anticipation",
+      "intensity": "medium",
+      "visual": {
+        "colors": ["#FFD700", "#FFFACD", "#87CEEB", "#98FB98"],
+        "brightness": "gradual_increase",
+        "saturation": "warm_growing",
+        "contrast": "soft",
+        "sharpness": "clear_soft"
+      },
+      "camera": {
+        "movements": ["slow_rise", "dolly_in", "crane_up"],
+        "shot_types": ["medium", "wide", "low_angle"],
+        "stability": "smooth"
+      },
+      "lighting": {
+        "style": "natural_golden",
+        "temperature": "golden_hour_3500k",
+        "intensity": "warming"
+      },
+      "audio": {
+        "music_genres": ["orchestral_uplifting", "pop_optimistic", "acoustic"],
+        "tempo": "moderate_80_100bpm",
+        "instruments": ["piano", "strings", "acoustic_guitar", "bell"]
+      },
+      "pacing": {
+        "edit_speed": "moderate",
+        "shot_duration": "medium_3_6s",
+        "transition_style": "smooth_optimistic"
+      },
+      "transitions": ["dissolve", "fade_in_from_black", "match_cut"],
+      "confidence": 0.90,
+      "reasoning": "Hope uses rising action, warm light, and uplifting audio progression to convey positive anticipation"
+    },
+    {
+      "id": "nostalgia",
+      "name": "Nostalgia",
+      "description": "Wistful longing for the past, sentimental reflection",
+      "intensity": "medium",
+      "visual": {
+        "colors": ["#D4A574", "#C4956A", "#E8D5B7", "#A0845C"],
+        "brightness": "warm_soft",
+        "saturation": "faded",
+        "contrast": "soft_low",
+        "sharpness": "slightly_soft"
+      },
+      "camera": {
+        "movements": ["slow_pan", "gentle_dolly"],
+        "shot_types": ["medium", "wide"],
+        "stability": "stable_soft"
+      },
+      "lighting": {
+        "style": "golden_hour",
+        "temperature": "very_warm_2800k",
+        "intensity": "soft_warm"
+      },
+      "audio": {
+        "music_genres": ["vintage", "acoustic", "piano_ballad"],
+        "tempo": "slow_50_70bpm",
+        "instruments": ["acoustic_guitar", "piano", "vinyl_crackle", "cello"]
+      },
+      "pacing": {
+        "edit_speed": "slow",
+        "shot_duration": "long_5_10s",
+        "transition_style": "gentle_dissolves"
+      },
+      "transitions": ["dissolve", "fade_to_sepia", "soft_wipe"],
+      "confidence": 0.88,
+      "reasoning": "Nostalgia relies on warm faded colors, soft lighting, and gentle pacing reminiscent of memory"
+    },
+    {
+      "id": "tension",
+      "name": "Tension",
+      "description": "Suspense, anticipation of conflict, unease",
+      "intensity": "building",
+      "visual": {
+        "colors": ["#2F2F2F", "#3D3D5C", "#1A1A2E", "#4A4A4A"],
+        "brightness": "low_growing",
+        "saturation": "muted",
+        "contrast": "increasing",
+        "sharpness": "sharp_detail"
+      },
+      "camera": {
+        "movements": ["slow_push_in", "dutch_angle", "slow_zoom"],
+        "shot_types": ["close_up", "extreme_close_up", "detail"],
+        "stability": "controlled_unease"
+      },
+      "lighting": {
+        "style": "chiaroscuro",
+        "temperature": "cool_to_warm",
+        "intensity": "fading_growing"
+      },
+      "audio": {
+        "music_genres": ["suspense", "drone", "minimalist"],
+        "tempo": "slow_irregular",
+        "instruments": ["strings_tremolo", "bass_drone", "clock_ticking"]
+      },
+      "pacing": {
+        "edit_speed": "slow_building",
+        "shot_duration": "lengthening",
+        "transition_style": "deliberate"
+      },
+      "transitions": ["dissolve slow", "cut", "fade_to_black"],
+      "confidence": 0.92,
+      "reasoning": "Tension builds through increasingly constrained framing, rising audio tension, and deliberate pacing"
+    },
+    {
+      "id": "surprise",
+      "name": "Surprise",
+      "description": "Sudden unexpected revelation or event",
+      "intensity": "high",
+      "visual": {
+        "colors": ["#FFFFFF_flash", "#FFD700", "#FF0000"],
+        "brightness": "sudden_shift",
+        "saturation": "burst",
+        "contrast": "extreme_shift",
+        "sharpness": "sudden_focus"
+      },
+      "camera": {
+        "movements": ["crash_zoom", "quick_whip_pan", "snap_tilt"],
+        "shot_types": ["extreme_close_up", "wide_reveal"],
+        "stability": "shock_movement"
+      },
+      "lighting": {
+        "style": "sudden_shift",
+        "temperature": "abrupt_change",
+        "intensity": "flash"
+      },
+      "audio": {
+        "music_genres": ["orchestral_stab", "impact_sound"],
+        "tempo": "sudden",
+        "instruments": ["brass_stab", "percussion_impact", "silence_then_burst"]
+      },
+      "pacing": {
+        "edit_speed": "sudden_slowdown",
+        "shot_duration": "brief_then_hold",
+        "transition_style": "shock_cut"
+      },
+      "transitions": ["smash_cut", "jump_cut", "quick_flash"],
+      "confidence": 0.89,
+      "reasoning": "Surprise relies on abrupt contrast shifts in all elements to create a startle response"
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity",
+      "description": "Intrigue, desire to learn, inquisitive engagement",
+      "intensity": "medium_building",
+      "visual": {
+        "colors": ["#4A90D9", "#7BC8F6", "#2ECC71", "#F39C12"],
+        "brightness": "medium_bright",
+        "saturation": "moderate",
+        "contrast": "clear",
+        "sharpness": "detail_oriented"
+      },
+      "camera": {
+        "movements": ["slow_reveal", "explore_pan", "track"],
+        "shot_types": ["medium", "detail", "over_shoulder"],
+        "stability": "smooth_exploratory"
+      },
+      "lighting": {
+        "style": "natural_revealing",
+        "temperature": "neutral_balanced",
+        "intensity": "gradually_revealing"
+      },
+      "audio": {
+        "music_genres": ["mystery", "light_ambient", "intelligent_electronic"],
+        "tempo": "moderate_70_90bpm",
+        "instruments": ["piano", "plucked_strings", "light_percussion"]
+      },
+      "pacing": {
+        "edit_speed": "moderate",
+        "shot_duration": "medium_3_7s",
+        "transition_style": "revealing"
+      },
+      "transitions": ["dissolve", "match_cut", "wipe_reveal"],
+      "confidence": 0.87,
+      "reasoning": "Curiosity benefits from gradual revelation, clear detail-oriented visuals, and exploratory camera movements"
+    }
+  ]
+}

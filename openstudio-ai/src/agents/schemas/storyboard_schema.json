@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Storyboard Output Schema",
+  "type": "object",
+  "required": ["projectTitle", "scenes", "metadata"],
+  "properties": {
+    "projectTitle": { "type": "string" },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sceneNumber", "name", "totalDuration", "shots", "diversityScore", "repetitionAlerts", "optimizationSummary"],
+        "properties": {
+          "sceneNumber": { "type": "integer" },
+          "name": { "type": "string" },
+          "totalDuration": { "type": "number" },
+          "shots": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "required": ["shotNumber", "id", "description", "camera", "motion", "lighting", "duration", "transition", "purpose", "emotion", "retentionGoal", "visualDiversityScore"],
+              "properties": {
+                "shotNumber": { "type": "integer" },
+                "id": { "type": "string" },
+                "description": { "type": "string" },
+                "duration": { "type": "number", "minimum": 1, "maximum": 3 },
+                "purpose": { "type": "string" },
+                "emotion": { "type": "string" },
+                "retentionGoal": { "type": "string" },
+                "visualDiversityScore": { "type": "number", "minimum": 0, "maximum": 1 },
+                "repetitionWarnings": { "type": "array", "items": { "type": "string" } },
+                "optimizationNotes": { "type": "array", "items": { "type": "string" } },
+                "pacingNotes": { "type": "array", "items": { "type": "string" } },
+                "camera": {
+                  "type": "object",
+                  "required": ["shotType", "angle", "movement", "focalLength", "framing"],
+                  "properties": {
+                    "shotType": { "type": "string" },
+                    "angle": { "type": "string" },
+                    "movement": { "type": "string" },
+                    "focalLength": { "type": "string" },
+                    "framing": { "type": "string" },
+                    "composition": { "type": "array", "items": { "type": "string" } }
+                  }
+                },
+                "motion": { "type": "string" },
+                "lighting": {
+                  "type": "object",
+                  "required": ["setup", "temperature", "intensity"]
+                },
+                "transition": {
+                  "type": "object",
+                  "required": ["inType", "outType", "duration"]
+                }
+              }
+            }
+          },
+          "diversityScore": { "type": "number" },
+          "repetitionAlerts": { "type": "array", "items": { "type": "string" } },
+          "optimizationSummary": { "type": "string" }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "totalScenes", "totalShots", "totalDuration", "overallDiversityScore", "overallPacingRhythm", "subAgents"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "totalScenes": { "type": "integer" },
+        "totalShots": { "type": "integer" },
+        "totalDuration": { "type": "number" },
+        "overallDiversityScore": { "type": "number" },
+        "overallPacingRhythm": { "type": "string" },
+        "subAgents": { "type": "array", "items": { "type": "string" } },
+        "inputVisualPlanId": { "type": "string" }
+      }
+    }
+  }
+}

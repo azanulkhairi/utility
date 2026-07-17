@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Asset Plan Output Schema",
+  "type": "object",
+  "required": ["projectTitle", "scenes", "metadata"],
+  "properties": {
+    "projectTitle": { "type": "string" },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sceneNumber", "name", "shots"],
+        "properties": {
+          "sceneNumber": { "type": "integer" },
+          "name": { "type": "string" },
+          "shots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["shotNumber", "id", "sceneNumber", "sceneName", "primaryAsset", "fallbackChain"],
+              "properties": {
+                "shotNumber": { "type": "integer" },
+                "id": { "type": "string" },
+                "sceneNumber": { "type": "integer" },
+                "sceneName": { "type": "string" },
+                "primaryAsset": {
+                  "type": "object",
+                  "required": ["assetType", "searchKeyword", "confidence", "reasoning"],
+                  "properties": {
+                    "assetType": { "type": "string", "enum": ["real_footage", "local_footage", "stock_footage", "motion_graphic", "diagram", "stop_motion", "ai_video", "ai_image"] },
+                    "searchKeyword": { "type": "string" },
+                    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+                    "reasoning": { "type": "string" }
+                  }
+                },
+                "fallbackChain": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["assetType", "searchKeyword", "confidence", "reasoning"]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "totalScenes", "totalShots", "assetTypeDistribution", "averageConfidence"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "totalScenes": { "type": "integer" },
+        "totalShots": { "type": "integer" },
+        "assetTypeDistribution": {
+          "type": "object",
+          "patternProperties": {
+            "^(real_footage|local_footage|stock_footage|motion_graphic|diagram|stop_motion|ai_video|ai_image)$": { "type": "integer" }
+          }
+        },
+        "averageConfidence": { "type": "number" },
+        "inputStoryboardId": { "type": "string" }
+      }
+    }
+  }
+}

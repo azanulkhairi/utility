@@ -1,0 +1,197 @@
+{
+  "library": "pace_library",
+  "version": "1.0.0",
+  "description": "Pacing guidelines, editing rhythm, shot duration recommendations, and tension curves",
+  "pacing_types": [
+    {
+      "id": "very_slow",
+      "name": "Very Slow",
+      "description": "Contemplative, meditative pacing with extended takes",
+      "shot_duration_range": "10_30s",
+      "editing_rhythm": "minimal_cuts",
+      "emotional_impact": "contemplative, meditative, hypnotic",
+      "when_to_use": "Art films, atmospheric scenes, deep emotional moments",
+      "when_to_avoid": "Action, comedy, educational content, tutorials",
+      "example_films": "Tarkovsky's Stalker, 2001 Space Odyssey, Barry Lyndon",
+      "musical_tempo": "30_50bpm",
+      "confidence": 0.93,
+      "reasoning": "Very slow pacing creates hypnotic contemplation by allowing viewer to absorb every detail of frame"
+    },
+    {
+      "id": "slow",
+      "name": "Slow",
+      "description": "Deliberate, thoughtful pacing with extended takes",
+      "shot_duration_range": "5_12s",
+      "editing_rhythm": "deliberate_cuts",
+      "emotional_impact": "thoughtful, dramatic, weighty",
+      "when_to_use": "Dramatic scenes, emotional moments, dialogue",
+      "when_to_avoid": "Action sequences, music videos, energetic content",
+      "example_films": "The Godfather, Blade Runner 2049, There Will Be Blood",
+      "musical_tempo": "50_70bpm",
+      "confidence": 0.95,
+      "reasoning": "Slow pacing adds weight and importance to scenes by giving viewers time to process emotional content"
+    },
+    {
+      "id": "moderate",
+      "name": "Moderate",
+      "description": "Standard narrative pacing, balanced and engaging",
+      "shot_duration_range": "3_7s",
+      "editing_rhythm": "balanced_cuts",
+      "emotional_impact": "engaged, comfortable, narrative",
+      "when_to_use": "Standard narrative, interviews, most content",
+      "when_to_avoid": "Action climax, meditative moments",
+      "example_films": "Most Hollywood films, The Social Network, Marriage Story",
+      "musical_tempo": "70_100bpm",
+      "confidence": 0.96,
+      "reasoning": "Moderate pacing is the default narrative rhythm, maintaining engagement without rushing or dragging"
+    },
+    {
+      "id": "fast",
+      "name": "Fast",
+      "description": "Energetic, rapid editing for dynamic sequences",
+      "shot_duration_range": "1_4s",
+      "editing_rhythm": "rapid_cuts",
+      "emotional_impact": "energetic, exciting, urgent",
+      "when_to_use": "Action scenes, montages, music videos, sports",
+      "when_to_avoid": "Emotional conversations, contemplative moments",
+      "example_films": "Mad Max Fury Road, The Bourne Supremacy, Edgar Wright films",
+      "musical_tempo": "100_140bpm",
+      "confidence": 0.94,
+      "reasoning": "Fast pacing creates excitement and urgency through rapid visual stimulation and rhythm"
+    },
+    {
+      "id": "very_fast",
+      "name": "Very Fast",
+      "description": "Intense, rapid-fire editing for maximum impact",
+      "shot_duration_range": "0_5_2s",
+      "editing_rhythm": "machine_gun_cuts",
+      "emotional_impact": "intense, overwhelming, chaotic",
+      "when_to_use": "Action climax, intense montages, trailers, fight scenes",
+      "when_to_avoid": "Dialogue, exposition, emotional moments",
+      "example_films": "Mad Max Fury Road climax, Baby Driver heist, Crank",
+      "musical_tempo": "140_180bpm",
+      "confidence": 0.91,
+      "reasoning": "Very fast pacing overwhelms the senses with rapid visual input, creating maximum intensity"
+    }
+  ],
+  "tension_curve": [
+    {
+      "phase": "establishment",
+      "position": "beginning",
+      "duration_percentage": "20",
+      "pacing": "moderate",
+      "description": "Introduce characters, setting, and initial situation",
+      "audience_state": "curious, oriented"
+    },
+    {
+      "phase": "rising_action",
+      "position": "early_middle",
+      "duration_percentage": "30",
+      "pacing": "fast_gradual",
+      "description": "Introduce conflict, complications, and obstacles",
+      "audience_state": "engaged, concerned"
+    },
+    {
+      "phase": "climax_build",
+      "position": "mid_to_late",
+      "duration_percentage": "20",
+      "pacing": "slow_building_to_fast",
+      "description": "Build tension toward peak through slower then accelerating pace",
+      "audience_state": "tense, anticipatory"
+    },
+    {
+      "phase": "climax",
+      "position": "peak",
+      "duration_percentage": "10",
+      "pacing": "very_fast",
+      "description": "Peak of conflict, highest tension, fastest editing",
+      "audience_state": "maximally_engaged, excited"
+    },
+    {
+      "phase": "falling_action",
+      "position": "late",
+      "duration_percentage": "10",
+      "pacing": "slowing",
+      "description": "Resolution beginning, tension decreasing",
+      "audience_state": "relieved, reflective"
+    },
+    {
+      "phase": "resolution",
+      "position": "end",
+      "duration_percentage": "10",
+      "pacing": "slow_to_moderate",
+      "description": "Final outcome, emotional settling, conclusion",
+      "audience_state": "satisfied, reflective"
+    }
+  ],
+  "edit_rhythm_patterns": [
+    {
+      "pattern": "accelerating",
+      "description": "Shots get progressively shorter, building tension",
+      "usage": "Action climax, argument escalation, race against time",
+      "emotional_effect": "increasing_tension"
+    },
+    {
+      "pattern": "decelerating",
+      "description": "Shots get progressively longer, releasing tension",
+      "usage": "Resolution, aftermath, emotional settling",
+      "emotional_effect": "relief, reflection"
+    },
+    {
+      "pattern": "staccato",
+      "description": "Irregular rhythm with varied shot lengths",
+      "usage": "Unpredictable scenes, tension, psychological unease",
+      "emotional_effect": "unease, unpredictability"
+    },
+    {
+      "pattern": "pulsing",
+      "description": "Rhythmic alternation of short and long shots",
+      "usage": "Music videos, dance sequences, rhythmic content",
+      "emotional_effect": "energy, rhythm"
+    },
+    {
+      "pattern": "sustained",
+      "description": "Consistent shot length throughout sequence",
+      "usage": "Monologue, interview, meditation",
+      "emotional_effect": "stability, focus"
+    }
+  ],
+  "content_type_pacing": [
+    {
+      "content_type": "educational_tutorial",
+      "recommended_pacing": "moderate",
+      "avg_shot_duration": "4_8s",
+      "reasoning": "Educational content needs balanced pacing for comprehension and retention"
+    },
+    {
+      "content_type": "entertainment_vlog",
+      "recommended_pacing": "fast",
+      "avg_shot_duration": "2_5s",
+      "reasoning": "Entertainment content requires energetic pacing to maintain attention"
+    },
+    {
+      "content_type": "documentary",
+      "recommended_pacing": "moderate",
+      "avg_shot_duration": "5_12s",
+      "reasoning": "Documentaries balance information delivery with visual engagement"
+    },
+    {
+      "content_type": "cinematic_narrative",
+      "recommended_pacing": "varied",
+      "avg_shot_duration": "3_15s_varied",
+      "reasoning": "Narrative content requires varied pacing to match emotional story beats"
+    },
+    {
+      "content_type": "social_media_short",
+      "recommended_pacing": "very_fast",
+      "avg_shot_duration": "1_3s",
+      "reasoning": "Short-form content needs rapid pacing for immediate engagement in competitive feeds"
+    },
+    {
+      "content_type": "music_video",
+      "recommended_pacing": "matched_to_music",
+      "avg_shot_duration": "1_4s_music_dependent",
+      "reasoning": "Music video pacing must match musical rhythm and energy for visual-audio cohesion"
+    }
+  ]
+}

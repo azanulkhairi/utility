@@ -1,0 +1,225 @@
+{
+  "library": "visual_language",
+  "version": "1.0.0",
+  "description": "Comprehensive visual language rules, color theory, and composition principles",
+  "color_psychology": [
+    {
+      "color": "red",
+      "hex": "#FF0000",
+      "emotions": ["passion", "anger", "excitement", "danger", "love"],
+      "usage": "Call to action, urgent elements, romantic scenes, warning signals",
+      "cultural_notes": "Good luck in China, danger in Western cultures, mourning in South Africa",
+      "cinematic_use": "Kubrick's red in The Shining, red dress in Schindler's List",
+      "complementary": "#00FFFF",
+      "analogous": ["#FF4500", "#FF6347"]
+    },
+    {
+      "color": "blue",
+      "hex": "#0000FF",
+      "emotions": ["calm", "trust", "sadness", "professionalism", "cold"],
+      "usage": "Corporate branding, serene landscapes, sad moments, technology",
+      "cultural_notes": "Heavenly in Western, immortality in Eastern, mourning in Iran",
+      "cinematic_use": "Blue filter in Amelie, cold blue in Matrix, Moonlight's blue tones",
+      "complementary": "#FFA500",
+      "analogous": ["#00008B", "#4682B4"]
+    },
+    {
+      "color": "yellow",
+      "hex": "#FFD700",
+      "emotions": ["joy", "optimism", "warmth", "caution", "creativity"],
+      "usage": "Happy scenes, childhood memories, highlight elements, warning",
+      "cultural_notes": "Sacred in India, courage in Japan, betrayal in France",
+      "cinematic_use": "Yellow in Kill Bill, Wes Anderson's palettes, Her's warm tones",
+      "complementary": "#800080",
+      "analogous": ["#FFA500", "#FFFF00"]
+    },
+    {
+      "color": "green",
+      "hex": "#00FF00",
+      "emotions": ["nature", "growth", "envy", "health", "harmony"],
+      "usage": "Nature scenes, eco-friendly themes, jealousy, medical contexts",
+      "cultural_notes": "Sacred in Islam, infidelity in China, luck in Ireland",
+      "cinematic_use": "Matrix green, The Green Knight, nature documentaries",
+      "complementary": "#FF00FF",
+      "analogous": ["#228B22", "#32CD32"]
+    },
+    {
+      "color": "purple",
+      "hex": "#800080",
+      "emotions": ["luxury", "mystery", "spirituality", "royalty", "creativity"],
+      "usage": "Luxury products, magical elements, royal ceremonies, artistic contexts",
+      "cultural_notes": "Mourning in Thailand, wealth globally, spirituality in Western",
+      "cinematic_use": "Purple Rain, Wizard of Oz's violet, Suspiria's neon purple",
+      "complementary": "#FFFF00",
+      "analogous": ["#4B0082", "#8A2BE2"]
+    },
+    {
+      "color": "orange",
+      "hex": "#FFA500",
+      "emotions": ["energy", "enthusiasm", "warmth", "adventure", "affordability"],
+      "usage": "Sports brands, outdoor themes, autumn scenes, children's content",
+      "cultural_notes": "Sacred in Hinduism, high visibility globally",
+      "cinematic_use": "Mad Max's desert orange, La La Land's sunset tones",
+      "complementary": "#0000FF",
+      "analogous": ["#FF4500", "#FFD700"]
+    },
+    {
+      "color": "black",
+      "hex": "#000000",
+      "emotions": ["power", "elegance", "mystery", "death", "sophistication"],
+      "usage": "Luxury brands, dramatic scenes, noir aesthetics, formal contexts",
+      "cultural_notes": "Mourning in Western, power in fashion, evil in many cultures",
+      "cinematic_use": "Film noir shadows, Darth Vader, The Dark Knight",
+      "complementary": "#FFFFFF",
+      "analogous": ["#1A1A1A", "#2F2F2F"]
+    },
+    {
+      "color": "white",
+      "hex": "#FFFFFF",
+      "emotions": ["purity", "cleanliness", "innocence", "emptiness", "new_beginning"],
+      "usage": "Medical contexts, minimal design, weddings, futuristic scenes",
+      "cultural_notes": "Mourning in Eastern cultures, purity in Western, death in Japan",
+      "cinematic_use": "2001 A Space Odyssey white rooms, The Lighthouse's white",
+      "complementary": "#000000",
+      "analogous": ["#F5F5F5", "#FAFAFA"]
+    }
+  ],
+  "composition_rules": [
+    {
+      "id": "rule_of_thirds",
+      "name": "Rule of Thirds",
+      "description": "Divide frame into 3x3 grid, place key elements at intersection points",
+      "usage": "Standard framing for subjects, landscapes, balanced compositions",
+      "effect": "Creates dynamic tension and visual interest",
+      "confidence": 0.95,
+      "reasoning": "Most widely used composition rule in cinematography, proven by eye-tracking studies"
+    },
+    {
+      "id": "golden_ratio",
+      "name": "Golden Ratio / Golden Spiral",
+      "description": "Use 1.618 proportion for natural aesthetic balance",
+      "usage": "Fine art, dramatic cinematography, nature photography",
+      "effect": "Creates natural, organic visual flow",
+      "confidence": 0.88,
+      "reasoning": "Found in nature and classical art, theory of natural aesthetic preference"
+    },
+    {
+      "id": "leading_lines",
+      "name": "Leading Lines",
+      "description": "Use lines in frame to guide viewer's eye toward main subject",
+      "usage": "Roads, railways, architecture, natural formations",
+      "effect": "Directs attention, creates depth, adds journey narrative",
+      "confidence": 0.93,
+      "reasoning": "Fundamental visual perception principle — eyes follow lines naturally"
+    },
+    {
+      "id": "framing",
+      "name": "Framing / Frame within Frame",
+      "description": "Use foreground elements to frame the main subject",
+      "usage": "Doorways, windows, archways, natural frames (trees)",
+      "effect": "Adds depth, context, and voyeuristic feel",
+      "confidence": 0.90,
+      "reasoning": "Creates visual depth and contextual storytelling through environmental elements"
+    },
+    {
+      "id": "symmetry",
+      "name": "Symmetry / Balance",
+      "description": "Mirror-like composition with equal visual weight on both sides",
+      "usage": "Architecture, formal scenes, establishing shots",
+      "effect": "Creates stability, grandeur, artificial or formal feeling",
+      "confidence": 0.86,
+      "reasoning": "Wes Anderson signature, effective for establishing order or artificiality"
+    },
+    {
+      "id": "depth_of_field",
+      "name": "Depth of Field Control",
+      "description": "Use shallow or deep focus to direct attention",
+      "usage": "Shallow: portraits, isolation. Deep: landscapes, documentaries",
+      "effect": "Controls what viewer focuses on, creates cinematic feel",
+      "confidence": 0.94,
+      "reasoning": "Essential cinematographic tool for attention direction and cinematic quality"
+    },
+    {
+      "id": "negative_space",
+      "name": "Negative Space",
+      "description": "Leave empty space around subject for emphasis",
+      "usage": "Minimalist compositions, emotional isolation, product shots",
+      "effect": "Emphasizes subject, creates mood of isolation or contemplation",
+      "confidence": 0.87,
+      "reasoning": "Effective for emotional storytelling and minimalist aesthetic"
+    },
+    {
+      "id": "triangular",
+      "name": "Triangular Composition",
+      "description": "Arrange elements in triangle formation for stability",
+      "usage": "Group shots, still life, architectural photography",
+      "effect": "Creates stable, pleasing, balanced composition",
+      "confidence": 0.85,
+      "reasoning": "Classical art principle dating to Renaissance, proven visual stability"
+    }
+  ],
+  "color_harmonies": [
+    {
+      "type": "complementary",
+      "description": "Colors opposite on color wheel, high contrast",
+      "usage": "Eye-catching designs, dynamic tension, bold statements",
+      "examples": ["red-cyan", "blue-orange", "yellow-purple"]
+    },
+    {
+      "type": "analogous",
+      "description": "Colors next to each other on color wheel, harmonious",
+      "usage": "Calm, serene compositions, nature scenes, brand consistency",
+      "examples": ["blue-green-teal", "red-orange-yellow"]
+    },
+    {
+      "type": "triadic",
+      "description": "Three colors evenly spaced on color wheel",
+      "usage": "Vibrant, balanced palettes, children's content",
+      "examples": ["red-yellow-blue", "purple-green-orange"]
+    },
+    {
+      "type": "monochromatic",
+      "description": "Single color with varying saturation and brightness",
+      "usage": "Elegant, cohesive designs, mood pieces",
+      "examples": ["navy-blue-skyblue", "maroon-red-pink"]
+    },
+    {
+      "type": "split_complementary",
+      "description": "Base color plus two adjacent to its complement",
+      "usage": "High contrast with less tension than complementary",
+      "examples": ["blue-red_orange-yellow_orange"]
+    }
+  ],
+  "visual_hierarchy": [
+    {
+      "principle": "size_and_scale",
+      "description": "Larger elements draw attention first",
+      "priority": 1,
+      "application": "Title larger than body, main subject larger than background"
+    },
+    {
+      "principle": "color_contrast",
+      "description": "High contrast elements attract attention",
+      "priority": 2,
+      "application": "Bright CTA button on muted background"
+    },
+    {
+      "principle": "position",
+      "description": "Top-left to bottom-right reading order in Western cultures",
+      "priority": 3,
+      "application": "Most important elements placed in upper area of frame"
+    },
+    {
+      "principle": "motion",
+      "description": "Moving elements attract attention over static elements",
+      "priority": 4,
+      "application": "Animated elements for emphasis, kinetic typography"
+    },
+    {
+      "principle": "focus",
+      "description": "Sharp elements attract attention over blurry ones",
+      "priority": 5,
+      "application": "Selective focus to direct viewer attention"
+    }
+  ]
+}

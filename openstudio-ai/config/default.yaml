@@ -1,0 +1,74 @@
+# OpenStudio AI - Default Configuration
+# This file is loaded first, then overridden by environment-specific configs.
+
+app:
+  name: "OpenStudio AI"
+  version: "0.1.0"
+  environment: "development"
+  debug: false
+
+server:
+  host: "localhost"
+  port: 3000
+  api:
+    prefix: "/api/v1"
+    cors:
+      enabled: true
+      origins: ["*"]
+
+logging:
+  level: "info"
+  format: "json"
+  output: "console"
+  file:
+    enabled: false
+    path: "logs/openstudio.log"
+    maxSize: 10485760
+    maxFiles: 5
+
+database:
+  provider: "json"
+  path: "data"
+
+storage:
+  provider: "local"
+  basePath: "output"
+  tempPath: "temp"
+  maxFileSize: 1073741824
+
+cache:
+  provider: "file"
+  directory: "cache"
+  defaultTtl: 3600000
+  maxSize: 1073741824
+
+workflow:
+  maxConcurrentExecutions: 5
+  defaultTimeout: 3600000
+  maxRetries: 3
+  retryDelay: 5000
+
+renderer:
+  defaultFormat: "mp4"
+  defaultResolution: "1920x1080"
+  defaultFrameRate: 30
+  defaultQuality: "medium"
+  tempDirectory: "temp/rendering"
+
+agent:
+  heartbeatInterval: 30000
+  maxTaskTimeout: 1800000
+  maxConcurrentTasks: 10
+
+plugin:
+  directory: "plugins"
+  autoLoad: true
+  allowUnsafe: false
+
+knowledge:
+  basePath: "knowledge"
+  enabled: true
+
+monitoring:
+  enabled: false
+  metricsPort: 9090

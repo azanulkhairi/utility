@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Timeline Output Schema",
+  "type": "object",
+  "required": ["projectTitle", "totalDuration", "frameRate", "resolution", "scenes", "audioTrack", "subtitleTrack", "metadata"],
+  "properties": {
+    "projectTitle": { "type": "string" },
+    "totalDuration": { "type": "number" },
+    "frameRate": { "type": "integer" },
+    "resolution": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sceneNumber", "name", "startTime", "endTime", "duration", "shots"],
+        "properties": {
+          "sceneNumber": { "type": "integer" },
+          "name": { "type": "string" },
+          "startTime": { "type": "number", "minimum": 0 },
+          "endTime": { "type": "number", "minimum": 0 },
+          "duration": { "type": "number", "minimum": 0 },
+          "shots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["shotNumber", "id", "sceneNumber", "assetType", "startTime", "endTime", "duration"],
+              "properties": {
+                "shotNumber": { "type": "integer" },
+                "id": { "type": "string" },
+                "sceneNumber": { "type": "integer" },
+                "description": { "type": "string" },
+                "assetType": { "type": "string" },
+                "searchKeyword": { "type": "string" },
+                "shotType": { "type": "string" },
+                "angle": { "type": "string" },
+                "movement": { "type": "string" },
+                "motion": { "type": "string" },
+                "focalLength": { "type": "string" },
+                "framing": { "type": "string" },
+                "composition": { "type": "array", "items": { "type": "string" } },
+                "lighting": {
+                  "type": "object",
+                  "required": ["setup", "temperature", "intensity"],
+                  "properties": {
+                    "setup": { "type": "string" },
+                    "temperature": { "type": "string" },
+                    "intensity": { "type": "string" }
+                  }
+                },
+                "startTime": { "type": "number", "minimum": 0 },
+                "endTime": { "type": "number", "minimum": 0 },
+                "duration": { "type": "number", "minimum": 0 },
+                "transitionIn": { "type": "string" },
+                "transitionOut": { "type": "string" },
+                "transitionDuration": { "type": "number" },
+                "subtitles": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["index", "text", "startTime", "endTime"],
+                    "properties": {
+                      "index": { "type": "integer" },
+                      "text": { "type": "string" },
+                      "startTime": { "type": "number" },
+                      "endTime": { "type": "number" }
+                    }
+                  }
+                },
+                "confidence": { "type": "number" },
+                "emotion": { "type": "string" },
+                "purpose": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "audioTrack": {
+      "type": "object",
+      "required": ["source", "duration", "sampleRate", "channels"],
+      "properties": {
+        "source": { "type": "string" },
+        "duration": { "type": "number" },
+        "sampleRate": { "type": "integer" },
+        "channels": { "type": "integer" }
+      }
+    },
+    "subtitleTrack": {
+      "type": "object",
+      "required": ["source", "entries"],
+      "properties": {
+        "source": { "type": "string" },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["index", "text", "startTime", "endTime"]
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "totalDuration", "totalScenes", "totalShots", "frameRate", "resolution", "gapCount", "overlapCount", "subtitleCount"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "totalDuration": { "type": "number" },
+        "totalScenes": { "type": "integer" },
+        "totalShots": { "type": "integer" },
+        "frameRate": { "type": "integer" },
+        "resolution": {
+          "type": "object",
+          "required": ["width", "height"],
+          "properties": {
+            "width": { "type": "integer" },
+            "height": { "type": "integer" }
+          }
+        },
+        "gapCount": { "type": "integer" },
+        "overlapCount": { "type": "integer" },
+        "subtitleCount": { "type": "integer" },
+        "inputStoryboardId": { "type": "string" }
+      }
+    }
+  }
+}

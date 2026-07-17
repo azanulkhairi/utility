@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Executive Producer Output Schema",
+  "type": "object",
+  "required": ["projectId", "topic", "targetLanguage", "videoDuration", "audience", "videoStyle", "projectGoal", "stages", "narrationEstimate", "productionPlan", "requiredAgents", "validation", "metadata"],
+  "properties": {
+    "projectId": { "type": "string", "description": "Unique project/correlation identifier" },
+    "topic": { "type": "string" },
+    "targetLanguage": { "type": "string" },
+    "videoDuration": { "type": "number", "minimum": 30 },
+    "audience": { "type": "string" },
+    "videoStyle": { "type": "string" },
+    "projectGoal": { "type": "string", "description": "Concise goal statement for the project" },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "estimatedDuration", "dependencies", "requiredAgentIds"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "estimatedDuration": { "type": "number" },
+          "dependencies": { "type": "array", "items": { "type": "string" } },
+          "requiredAgentIds": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "narrationEstimate": {
+      "type": "object",
+      "required": ["totalWords", "durationSeconds", "wordsPerMinute", "languageFactor"],
+      "properties": {
+        "totalWords": { "type": "integer" },
+        "durationSeconds": { "type": "number" },
+        "wordsPerMinute": { "type": "number" },
+        "languageFactor": { "type": "number" }
+      }
+    },
+    "productionPlan": {
+      "type": "object",
+      "required": ["structure", "hookStrategy", "pacingStrategy", "visualDensity", "emotionalArc", "keyMoments"],
+      "properties": {
+        "structure": { "type": "string" },
+        "hookStrategy": { "type": "string" },
+        "pacingStrategy": { "type": "string" },
+        "visualDensity": { "type": "string" },
+        "emotionalArc": { "type": "array", "items": { "type": "string" } },
+        "keyMoments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["time", "description"],
+            "properties": {
+              "time": { "type": "number" },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "requiredAgents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["agentId", "agentName", "purpose", "mandatory"],
+        "properties": {
+          "agentId": { "type": "string" },
+          "agentName": { "type": "string" },
+          "purpose": { "type": "string" },
+          "mandatory": { "type": "boolean" }
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "required": ["allInputsValid", "warnings", "errors"],
+      "properties": {
+        "allInputsValid": { "type": "boolean" },
+        "warnings": { "type": "array", "items": { "type": "string" } },
+        "errors": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "inputSummary"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "inputSummary": { "type": "string" }
+      }
+    }
+  }
+}

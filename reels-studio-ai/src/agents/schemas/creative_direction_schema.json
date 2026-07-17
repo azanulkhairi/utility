@@ -1,0 +1,113 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Creative Direction Output Schema",
+  "type": "object",
+  "required": ["projectTitle", "visualStyle", "decisions", "moodBoard", "musicDirection", "beatDirections", "overallCreativeVision", "metadata"],
+  "properties": {
+    "projectTitle": { "type": "string" },
+    "visualStyle": {
+      "type": "object",
+      "required": ["primary", "secondary", "colorPalette", "compositionPreference", "motionLanguage"],
+      "properties": {
+        "primary": {
+          "type": "object",
+          "properties": {
+            "quality": { "type": "string" },
+            "value": { "type": "string" },
+            "confidence": { "type": "number" },
+            "reasoning": { "type": "string" }
+          }
+        },
+        "secondary": { "type": "object" },
+        "colorPalette": {
+          "type": "object",
+          "required": ["primary", "secondary", "accent", "temperature", "moodAlignment", "confidence", "reasoning"],
+          "properties": {
+            "primary": { "type": "array", "items": { "type": "string" } },
+            "secondary": { "type": "array", "items": { "type": "string" } },
+            "accent": { "type": "array", "items": { "type": "string" } },
+            "temperature": { "type": "string" },
+            "moodAlignment": { "type": "string" },
+            "confidence": { "type": "number" },
+            "reasoning": { "type": "string" }
+          }
+        },
+        "compositionPreference": { "type": "array", "items": { "type": "string" } },
+        "motionLanguage": { "type": "string" }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["category", "decision", "options", "selected", "confidence", "reasoning"],
+        "properties": {
+          "category": { "type": "string" },
+          "decision": { "type": "string" },
+          "options": { "type": "array", "items": { "type": "string" } },
+          "selected": { "type": "string" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "reasoning": { "type": "string" },
+          "alternatives": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "moodBoard": {
+      "type": "object",
+      "required": ["dominantEmotion", "visualTexture", "lightingReference", "colorStory", "atmosphereDescription", "confidence", "reasoning"],
+      "properties": {
+        "dominantEmotion": { "type": "string" },
+        "visualTexture": { "type": "string" },
+        "lightingReference": { "type": "string" },
+        "colorStory": { "type": "string" },
+        "atmosphereDescription": { "type": "string" },
+        "confidence": { "type": "number" },
+        "reasoning": { "type": "string" }
+      }
+    },
+    "musicDirection": { "type": "object" },
+    "beatDirections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["beatId", "sourceBeatType", "emotion", "energy", "pace", "musicMood", "transitionStyle", "editingIntensity", "visualDensity", "retentionStrategy"],
+        "properties": {
+          "beatId": { "type": "string" },
+          "sourceBeatType": { "type": "string", "enum": ["Hook", "Question", "Problem", "Conflict", "Explanation", "Example", "Evidence", "Metaphor", "Story", "Insight", "Reflection", "Reveal", "CTA"] },
+          "emotion": { "type": "string" },
+          "energy": { "type": "string", "enum": ["low", "medium", "high", "very_high"] },
+          "pace": { "type": "string", "enum": ["slow", "medium", "fast"] },
+          "musicMood": { "type": "string" },
+          "transitionStyle": { "type": "string" },
+          "editingIntensity": { "type": "string", "enum": ["calm", "moderate", "dynamic", "aggressive"] },
+          "visualDensity": { "type": "string", "enum": ["sparse", "balanced", "rich"] },
+          "retentionStrategy": { "type": "string" },
+          "patternInterrupt": {
+            "type": "object",
+            "required": ["type", "reason", "frequency"],
+            "properties": {
+              "type": { "type": "string", "enum": ["motion_graphics", "stop_motion", "typography", "fast_montage", "interesting_statistic", "unexpected_metaphor"] },
+              "reason": { "type": "string" },
+              "frequency": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "overallCreativeVision": { "type": "string" },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "librariesReferenced", "narrativeType", "beatCount", "patternInterruptCount"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "librariesReferenced": { "type": "array", "items": { "type": "string" } },
+        "narrativeType": { "type": "string" },
+        "beatCount": { "type": "integer" },
+        "patternInterruptCount": { "type": "integer" }
+      }
+    }
+  }
+}

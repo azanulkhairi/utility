@@ -1,0 +1,146 @@
+{
+  "library": "music_library",
+  "version": "1.0.0",
+  "description": "Music and audio style guide for emotional scoring and sound design",
+  "genres": [
+    {
+      "id": "orchestral_epic",
+      "name": "Orchestral Epic",
+      "description": "Full orchestra with dramatic builds and powerful crescendos",
+      "emotional_palette": ["triumph", "awe", "heroism", "epic_scale", "victory"],
+      "tempo_range": "60_120bpm",
+      "instruments": ["strings_full", "brass", "timpani", "choir", "harp"],
+      "dynamics": "wide_range_ppp_to_fff",
+      "best_for": ["climax_scenes", "hero_moments", "landscape_reveals", "trailers"],
+      "cinematic_examples": ["Gladiator (Zimmer)", "Inception (Zimmer)", "Star Wars (Williams)"],
+      "mood_compatibility": ["awe", "triumph", "determination"],
+      "confidence": 0.95,
+      "reasoning": "Orchestral epic music creates grandeur and emotional weight through full orchestral forces"
+    },
+    {
+      "id": "ambient_drone",
+      "name": "Ambient / Drone",
+      "description": "Sustained tones, atmospheric pads, minimal evolution",
+      "emotional_palette": ["calm", "tension", "mystery", "emptiness", "contemplation"],
+      "tempo_range": "30_70bpm",
+      "instruments": ["synthesizer_pad", "field_recordings", "processed_guitar", "glass_harmonica"],
+      "dynamics": "narrow_quiet_range",
+      "best_for": ["background_atmosphere", "suspense", "contemplation", "transitional_scenes"],
+      "cinematic_examples": ["Under the Skin", "Blade Runner 2049 (Wallfisch)", "Solaris"],
+      "mood_compatibility": ["calm", "tension", "mystery", "sadness"],
+      "confidence": 0.93,
+      "reasoning": "Ambient music creates atmospheric depth without demanding attention, ideal for mood setting"
+    },
+    {
+      "id": "acoustic_folk",
+      "name": "Acoustic / Folk",
+      "description": "Organic acoustic instruments, intimate and warm",
+      "emotional_palette": ["warmth", "nostalgia", "sincerity", "simplicity", "homesickness"],
+      "tempo_range": "70_110bpm",
+      "instruments": ["acoustic_guitar", "banjo", "mandolin", "harmonica", "upright_piano"],
+      "dynamics": "gentle_to_moderate",
+      "best_for": ["intimate_scenes", "road_trips", "nostalgic_moments", "character_reflection"],
+      "cinematic_examples": ["Inside Llewyn Davis", "Captain Fantastic", "Nomadland"],
+      "mood_compatibility": ["nostalgia", "joy", "sadness", "hope"],
+      "confidence": 0.91,
+      "reasoning": "Acoustic music creates organic intimacy through natural instrumentation and warm tones"
+    },
+    {
+      "id": "electronic_upbeat",
+      "name": "Electronic Upbeat",
+      "description": "Synthesizer-driven energetic tracks with driving beats",
+      "emotional_palette": ["energy", "excitement", "modernity", "drive", "celebration"],
+      "tempo_range": "120_150bpm",
+      "instruments": ["synthesizer", "drum_machine", "bass_synth", "sampler", "vocoder"],
+      "dynamics": "consistent_energy",
+      "best_for": ["montages", "city_scenes", "modern_settings", "celebration"],
+      "cinematic_examples": ["Tron Legacy (Daft Punk)", "Drive (Cliff Martinez)", "The Social Network (Reznor)"],
+      "mood_compatibility": ["excitement", "joy", "determination", "curiosity"],
+      "confidence": 0.90,
+      "reasoning": "Electronic music creates contemporary energy and drive through rhythmic pulse and synthetic textures"
+    },
+    {
+      "id": "jazz_lounge",
+      "name": "Jazz / Lounge",
+      "description": "Smooth jazz, cool jazz, lounge atmospheres",
+      "emotional_palette": ["sophistication", "melancholy", "cool", "intimacy", "night_ambience"],
+      "tempo_range": "60_120bpm",
+      "instruments": ["saxophone", "piano_jazz", "double_bass", "brass_section", "brush_drums"],
+      "dynamics": "subtle_to_moderate",
+      "best_for": ["night_scenes", "upscale_settings", "romantic_moments", "noir_atmosphere"],
+      "cinematic_examples": ["La La Land (Hurwitz)", "Birdman", "The Shape of Water (Desplat)"],
+      "mood_compatibility": ["nostalgia", "romance", "sophistication", "melancholy"],
+      "confidence": 0.88,
+      "reasoning": "Jazz creates sophisticated urban atmosphere with emotional depth through improvisational nature"
+    },
+    {
+      "id": "piano_solo",
+      "name": "Piano Solo",
+      "description": "Solo piano, minimal and emotionally direct",
+      "emotional_palette": ["sadness", "introspection", "hope", "purity", "vulnerability"],
+      "tempo_range": "40_100bpm",
+      "instruments": ["grand_piano", "upright_piano", "prepared_piano"],
+      "dynamics": "delicate_to_passionate",
+      "best_for": ["emotional_climaxes", "intimate_revelations", "loss_scenes", "hope_moments"],
+      "cinematic_examples": ["The Pianist", "Interstellar (Zimmer)", "Amelie (Tiersen)"],
+      "mood_compatibility": ["sadness", "hope", "nostalgia", "calm", "awe"],
+      "confidence": 0.96,
+      "reasoning": "Solo piano creates direct emotional connection through pure, unadorned musical expression"
+    },
+    {
+      "id": "world_ethnic",
+      "name": "World / Ethnic",
+      "description": "Cultural instruments and traditional musical styles",
+      "emotional_palette": ["exotic", "earthy", "spiritual", "ancient", "connection"],
+      "tempo_range": "50_130bpm",
+      "instruments": ["sitar", "didgeridoo", "pan_flute", "djembe", "koto", "udu"],
+      "dynamics": "varied_by_tradition",
+      "best_for": ["travel_scenes", "cultural_context", "spiritual_moments", "nature_connection"],
+      "cinematic_examples": ["The Last Emperor", "Slumdog Millionaire (Rahman)", "The Lion King (Zimmer)"],
+      "mood_compatibility": ["calm", "awe", "curiosity", "joy"],
+      "confidence": 0.85,
+      "reasoning": "World music creates authentic cultural atmosphere and organic connection to place and tradition"
+    },
+    {
+      "id": "rock_alt",
+      "name": "Rock / Alternative",
+      "description": "Guitar-driven music with energy and attitude",
+      "emotional_palette": ["rebellion", "energy", "angst", "freedom", "determination"],
+      "tempo_range": "100_160bpm",
+      "instruments": ["electric_guitar", "bass_guitar", "drums_rock", "vocals"],
+      "dynamics": "loud_to_quiet_contrast",
+      "best_for": ["rebellion_scenes", "coming_of_age", "action_montages", "character_defiance"],
+      "cinematic_examples": ["Baby Driver", "School of Rock", "Almost Famous", "Scott Pilgrim"],
+      "mood_compatibility": ["excitement", "anger", "determination", "joy"],
+      "confidence": 0.87,
+      "reasoning": "Rock music brings youthful energy and defiant attitude through driving guitar and rhythm"
+    }
+  ],
+  "sound_design_principles": [
+    {
+      "principle": "diegetic_grounding",
+      "description": "Use sounds that originate from visible sources for realism",
+      "impact": "immersive, realistic, grounded"
+    },
+    {
+      "principle": "non_diegetic_enhancement",
+      "description": "Background score and effects not visible in scene",
+      "impact": "emotional guidance, tension building"
+    },
+    {
+      "principle": "sound_bridge",
+      "description": "Audio continues across visual cuts for smooth transitions",
+      "impact": "continuity, professional flow"
+    },
+    {
+      "principle": "audio_contrast",
+      "description": "Sudden silence or sound for dramatic emphasis",
+      "impact": "shock, emphasis, attention direction"
+    },
+    {
+      "principle": "layered_texture",
+      "description": "Multiple audio layers for rich soundscape",
+      "impact": "depth, realism, immersion"
+    }
+  ]
+}

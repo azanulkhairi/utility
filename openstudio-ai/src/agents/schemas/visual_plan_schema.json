@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Visual Plan Output Schema",
+  "type": "object",
+  "required": ["projectTitle", "creativeDirectionSummary", "visualDecisions", "scenes", "totalDuration", "shotCount", "technicalSpecs", "metadata"],
+  "properties": {
+    "projectTitle": { "type": "string" },
+    "creativeDirectionSummary": { "type": "string" },
+    "visualDecisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["paragraphId", "narrationSnippet", "communicationGoal", "visualCategory", "visualLanguage", "cameraStyle", "lighting", "shotTypes", "motion", "assetPriority", "isAbstract"],
+        "properties": {
+          "paragraphId": { "type": "string" },
+          "narrationSnippet": { "type": "string" },
+          "communicationGoal": { "type": "string" },
+          "visualCategory": { "type": "string", "enum": ["real_world", "motion_graphic", "diagram", "stop_motion", "ai_video", "ai_image"] },
+          "visualLanguage": { "type": "string" },
+          "visualMetaphor": { "type": "string" },
+          "cameraStyle": { "type": "string" },
+          "lighting": { "type": "string" },
+          "shotTypes": { "type": "array", "items": { "type": "string" } },
+          "motion": { "type": "string" },
+          "assetPriority": { "type": "array", "items": { "type": "string" } },
+          "isAbstract": { "type": "boolean" },
+          "fallbackRecommendation": {
+            "type": "object",
+            "required": ["primary", "reason"],
+            "properties": {
+              "primary": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["order", "name", "shots", "lighting", "transition", "duration", "mood", "colorFocus", "confidence", "reasoning"],
+        "properties": {
+          "order": { "type": "integer" },
+          "name": { "type": "string" },
+          "shots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "sceneOrder", "shotType", "cameraAngle", "cameraMovement", "focalLength", "framing", "duration", "composition", "visualFocus", "emotionalTarget"]
+            }
+          },
+          "lighting": {
+            "type": "object",
+            "required": ["setup", "temperature", "intensity", "keyLight", "fillLight", "backLight", "confidence", "reasoning"]
+          },
+          "transition": {
+            "type": "object",
+            "required": ["inType", "outType", "duration", "effect", "confidence", "reasoning"]
+          },
+          "duration": { "type": "number" },
+          "mood": { "type": "string" },
+          "colorFocus": { "type": "array", "items": { "type": "string" } },
+          "confidence": { "type": "number" },
+          "reasoning": { "type": "string" }
+        }
+      }
+    },
+    "totalDuration": { "type": "number" },
+    "shotCount": { "type": "integer" },
+    "technicalSpecs": {
+      "type": "object",
+      "required": ["resolution", "frameRate", "colorSpace", "aspectRatio"],
+      "properties": {
+        "resolution": { "type": "string" },
+        "frameRate": { "type": "number" },
+        "colorSpace": { "type": "string" },
+        "aspectRatio": { "type": "string" }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "librariesReferenced", "directionSummary", "decisionCount", "abstractConceptCount"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "librariesReferenced": { "type": "array", "items": { "type": "string" } },
+        "directionSummary": { "type": "string" },
+        "decisionCount": { "type": "integer" },
+        "abstractConceptCount": { "type": "integer" }
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "library": "lighting_library",
+  "version": "1.0.0",
+  "description": "Comprehensive lighting techniques, setups, and their emotional and narrative impact",
+  "lighting_setups": [
+    {
+      "id": "three_point",
+      "name": "Three-Point Lighting",
+      "description": "Key light, fill light, and back light for standard subject illumination",
+      "components": {
+        "key_light": "Primary light, 45 degrees from camera, 45 degrees elevation",
+        "fill_light": "Softer light opposite key, reduces shadows",
+        "back_light": "Behind subject, creates separation from background"
+      },
+      "ratio_key_fill": "2_1_to_4_1",
+      "emotional_impact": "professional, standard, controlled",
+      "when_to_use": "Interviews, standard scenes, narrative filmmaking",
+      "when_to_avoid": "Dramatic noir, naturalistic documentary",
+      "confidence": 0.98,
+      "reasoning": "Three-point lighting is the fundamental lighting setup in filmmaking, providing controlled dimension"
+    },
+    {
+      "id": "high_key",
+      "name": "High Key Lighting",
+      "description": "Bright, even lighting with minimal shadows, high fill light ratio",
+      "key_fill_ratio": "1_1_to_2_1",
+      "emotional_impact": "bright, optimistic, cheerful, commercial",
+      "when_to_use": "Comedies, commercials, lifestyle content, upbeat scenes",
+      "when_to_avoid": "Dramatic scenes, thrillers, noir, serious topics",
+      "confidence": 0.96,
+      "reasoning": "High key lighting creates an open, honest, optimistic feel by eliminating shadows and darkness"
+    },
+    {
+      "id": "low_key",
+      "name": "Low Key Lighting",
+      "description": "High contrast with deep shadows, minimal fill light",
+      "key_fill_ratio": "8_1_to_16_1",
+      "emotional_impact": "mysterious, dramatic, tense, noir",
+      "when_to_use": "Thrillers, noir, horror, dramatic reveals, mystery",
+      "when_to_avoid": "Corporate content, children's shows, comedies",
+      "confidence": 0.97,
+      "reasoning": "Low key lighting creates mystery and tension through shadow and high contrast"
+    },
+    {
+      "id": "chiaroscuro",
+      "name": "Chiaroscuro",
+      "description": "Strong contrast between light and dark, Rembrandt-style",
+      "key_fill_ratio": "8_1_plus",
+      "emotional_impact": "dramatic, artistic, psychological depth",
+      "when_to_use": "Character studies, psychological dramas, art films",
+      "when_to_avoid": "Bright commercial content, comedies",
+      "confidence": 0.93,
+      "reasoning": "Chiaroscuro lighting creates psychological depth through dramatic light and shadow interplay"
+    },
+    {
+      "id": "practical",
+      "name": "Practical Lighting",
+      "description": "Light sources visible in frame (lamps, candles, windows)",
+      "emotional_impact": "natural, realistic, atmospheric",
+      "when_to_use": "Naturalistic scenes, period pieces, intimate moments",
+      "when_to_avoid": "High-key commercial content, action sequences",
+      "confidence": 0.94,
+      "reasoning": "Practical lighting creates diegetic realism by having light sources visible within the scene"
+    },
+    {
+      "id": "motivated",
+      "name": "Motivated Lighting",
+      "description": "Lighting that appears to come from visible or implied sources",
+      "emotional_impact": "realistic, natural, immersive",
+      "when_to_use": "All narrative filmmaking, realistic contexts",
+      "when_to_avoid": "Stylized or expressionistic content",
+      "confidence": 0.95,
+      "reasoning": "Motivated lighting maintains realism by justifying light sources within scene logic"
+    },
+    {
+      "id": "golden_hour",
+      "name": "Golden Hour Lighting",
+      "description": "Warm, low-angle sunlight during first/last hour of day",
+      "color_temperature": "2800_3500K",
+      "emotional_impact": "warm, romantic, nostalgic, beautiful",
+      "when_to_use": "Romantic scenes, dramatic reveals, beauty shots",
+      "when_to_avoid": "Clinical scenes, horror, thriller (unless subverted)",
+      "confidence": 0.97,
+      "reasoning": "Golden hour creates universally appealing warm, soft light with long shadows and golden tones"
+    },
+    {
+      "id": "blue_hour",
+      "name": "Blue Hour / Twilight Lighting",
+      "description": "Cool, ambient light during twilight period",
+      "color_temperature": "9000_12000K",
+      "emotional_impact": "melancholic, calm, mysterious, transitional",
+      "when_to_use": "Transitional scenes, melancholic moments, urban settings",
+      "when_to_avoid": "Warm, happy content (unless contrasting)",
+      "confidence": 0.90,
+      "reasoning": "Blue hour provides cool ambient tones that evoke transition, melancholy, or calm"
+    },
+    {
+      "id": "silhouette",
+      "name": "Silhouette Lighting",
+      "description": "Subject backlit, appearing as dark shape against bright background",
+      "emotional_impact": "anonymous, iconic, mysterious, dramatic",
+      "when_to_use": "Reveals, dramatic entrances, anonymity, iconic imagery",
+      "when_to_avoid": "Character connection, emotional close-ups",
+      "confidence": 0.93,
+      "reasoning": "Silhouettes create iconic imagery by removing facial detail and emphasizing shape and form"
+    },
+    {
+      "id": "neon",
+      "name": "Neon / Practical Color Lighting",
+      "description": "Colored practical lights creating atmospheric color",
+      "emotional_impact": "stylized, urban, synthetic, moody",
+      "when_to_use": "Night scenes, cyberpunk, music videos, stylized content",
+      "when_to_avoid": "Naturalistic, period pieces (pre-electricity)",
+      "confidence": 0.88,
+      "reasoning": "Neon lighting creates stylized urban atmosphere through saturated color from practical sources"
+    }
+  ],
+  "color_temperature_guide": [
+    { "temperature": "1900K", "description": "Candlelight", "warmth": "very_warm", "mood": "intimate" },
+    { "temperature": "2800K", "description": "Tungsten/household", "warmth": "warm", "mood": "cozy" },
+    { "temperature": "3200K", "description": "Studio tungsten", "warmth": "warm", "mood": "standard_indoor" },
+    { "temperature": "4300K", "description": "Fluorescent", "warmth": "neutral", "mood": "office" },
+    { "temperature": "4800K", "description": "Daylight fluorescent", "warmth": "neutral_cool", "mood": "natural" },
+    { "temperature": "5500K", "description": "Daylight (noon)", "warmth": "neutral", "mood": "standard_outdoor" },
+    { "temperature": "6500K", "description": "Overcast daylight", "warmth": "cool", "mood": "moody" },
+    { "temperature": "9000K", "description": "Blue sky shade", "warmth": "cold", "mood": "cold_distant" },
+    { "temperature": "12000K", "description": "Twilight sky", "warmth": "very_cold", "mood": "melancholic" }
+  ],
+  "shadow_techniques": [
+    {
+      "id": "hard_shadow",
+      "description": "Sharp, defined shadow edges from small/single light source",
+      "effect": "Dramatic, tense, revealing",
+      "light_source": "small_light_or_direct_sun"
+    },
+    {
+      "id": "soft_shadow",
+      "description": "Diffuse, gradual shadow edges from large/diffuse source",
+      "effect": "Gentle, flattering, natural",
+      "light_source": "large_diffuser_or_softbox"
+    },
+    {
+      "id": "shadow_pattern",
+      "description": "Shadows cast through objects (blinds, leaves, windows)",
+      "effect": "Atmospheric, prison-like, natural texture",
+      "light_source": "patterned_gobo_or_natural"
+    }
+  ]
+}

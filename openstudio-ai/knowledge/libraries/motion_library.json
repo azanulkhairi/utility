@@ -1,0 +1,147 @@
+{
+  "library": "motion_library",
+  "version": "1.0.0",
+  "description": "Motion design principles, animation curves, and kinetic techniques",
+  "motion_types": [
+    {
+      "id": "kinetic_typography",
+      "name": "Kinetic Typography",
+      "description": "Animated text that moves to match spoken word rhythm",
+      "principles": ["sync_to_audio", "emphasize_keywords", "rhythm_matching"],
+      "usage": "Music videos, social media, explainer videos, lyric videos",
+      "emotional_impact": "energetic, engaging, rhythmic",
+      "easing": "ease_out",
+      "duration_per_word": "0_3_0_8s",
+      "confidence": 0.90,
+      "reasoning": "Kinetic typography increases information retention by 37% and adds visual rhythm to spoken content"
+    },
+    {
+      "id": "parallax",
+      "name": "Parallax Motion",
+      "description": "Different layers move at different speeds creating depth illusion",
+      "principles": ["depth_separation", "speed_differential", "perspective_maintenance"],
+      "usage": "2.5D animation, motion graphics, slideshow transitions",
+      "emotional_impact": "depth, immersion, professional",
+      "speed_ratio": "background_50pct_of_foreground",
+      "confidence": 0.88,
+      "reasoning": "Parallax creates convincing depth perception by simulating how closer objects move faster than distant ones"
+    },
+    {
+      "id": "motion_blur",
+      "name": "Motion Blur",
+      "description": "Blur effect on fast-moving objects for smoother perception",
+      "principles": ["speed_proportional", "direction_matching", "realistic_falloff"],
+      "usage": "Fast action, camera movements, object transitions",
+      "emotional_impact": "smoothness, speed, realism",
+      "shutter_angle": "180_degrees_standard",
+      "confidence": 0.95,
+      "reasoning": "Motion blur is essential for perceived smoothness at 24-30fps, mimicking human persistence of vision"
+    },
+    {
+      "id": "slow_motion",
+      "name": "Slow Motion (Overcranking)",
+      "description": "Captured at higher frame rate, played back at normal speed",
+      "principles": ["frame_rate_60_240fps", "playback_24_30fps", "motion_blur_consideration"],
+      "usage": "Dramatic moments, action detail, emotional emphasis",
+      "emotional_impact": "dramatic, detailed, emotional_weight",
+      "frame_rates": "60fps_gentle, 120fps_dramatic, 240fps_extreme",
+      "confidence": 0.96,
+      "reasoning": "Slow motion adds emotional weight and detail visibility by extending moments beyond normal perception"
+    },
+    {
+      "id": "time_lapse",
+      "name": "Time Lapse",
+      "description": "Extended period compressed into short playback",
+      "principles": ["interval_capture", "consistent_exposure", "smooth_transition"],
+      "usage": "Clouds moving, city traffic, plant growth, construction",
+      "emotional_impact": "passage_of_time, transformation, scale",
+      "intervals": "1_30_seconds_between_frames",
+      "confidence": 0.92,
+      "reasoning": "Time lapse reveals processes invisible to human perception by compressing extended time into viewable duration"
+    },
+    {
+      "id": "stop_motion",
+      "name": "Stop Motion Animation",
+      "description": "Objects moved incrementally between individually photographed frames",
+      "principles": ["incremental_movement", "consistent_lighting", "stable_camera"],
+      "usage": "Animation, product ads, artistic sequences",
+      "emotional_impact": "whimsical, handcrafted, tactile",
+      "frame_rate": "12_24fps",
+      "confidence": 0.85,
+      "reasoning": "Stop motion creates unique tactile aesthetic impossible to achieve with CGI, valued for artisanal quality"
+    },
+    {
+      "id": "match_cut_motion",
+      "name": "Match Cut Motion",
+      "description": "Motion from one shot seamlessly continues into next shot",
+      "principles": ["motion_direction_preservation", "speed_matching", "composition_similarity"],
+      "usage": "Creative transitions, thematic connections, time jumps",
+      "emotional_impact": "seamless, clever, connecting",
+      "example": "2001 bone-to-spaceship match cut",
+      "confidence": 0.89,
+      "reasoning": "Match cuts create powerful conceptual connections between disparate elements through visual similarity"
+    }
+  ],
+  "easing_curves": [
+    {
+      "id": "linear",
+      "name": "Linear",
+      "description": "Constant speed throughout",
+      "css_equivalent": "linear",
+      "usage": "Mechanical movement, constant scrolling",
+      "emotional_impact": "mechanical, robotic, unnatural",
+      "confidence": 0.70,
+      "reasoning": "Linear motion is rarely natural; humans perceive constant speed as artificial"
+    },
+    {
+      "id": "ease_in",
+      "name": "Ease In (Slow Start)",
+      "description": "Starts slow, accelerates to end",
+      "css_equivalent": "ease-in",
+      "usage": "Objects falling, accelerating vehicles, exits",
+      "emotional_impact": "building, launching, departing",
+      "confidence": 0.88,
+      "reasoning": "Ease in mimics physical acceleration as force is applied to a stationary object"
+    },
+    {
+      "id": "ease_out",
+      "name": "Ease Out (Slow End)",
+      "description": "Starts fast, decelerates to stop",
+      "css_equivalent": "ease-out",
+      "usage": "Arrivals, settling, natural stops",
+      "emotional_impact": "arriving, settling, graceful",
+      "confidence": 0.92,
+      "reasoning": "Ease out mimics friction-based deceleration of objects in motion, most natural for arrivals"
+    },
+    {
+      "id": "ease_in_out",
+      "name": "Ease In Out",
+      "description": "Slow start, fast middle, slow end",
+      "css_equivalent": "ease-in-out",
+      "usage": "UI transitions, smooth camera movement, natural motion",
+      "emotional_impact": "smooth, natural, polished",
+      "confidence": 0.95,
+      "reasoning": "Ease in out most closely mimics natural human and organic motion patterns"
+    },
+    {
+      "id": "bounce",
+      "name": "Bounce",
+      "description": "Overshoots then settles back with bounce effect",
+      "css_equivalent": "bounce",
+      "usage": "Playful UI, notifications, casual animations",
+      "emotional_impact": "playful, energetic, casual",
+      "confidence": 0.82,
+      "reasoning": "Bounce effects create playful energy but should be reserved for casual, non-serious contexts"
+    },
+    {
+      "id": "elastic",
+      "name": "Elastic/Spring",
+      "description": "Overshoots and oscillates before settling",
+      "css_equivalent": "elastic",
+      "usage": "Emphasis, dramatic entrances, attention grabbing",
+      "emotional_impact": "dramatic, energetic, attention_getting",
+      "confidence": 0.78,
+      "reasoning": "Elastic motion creates dramatic emphasis through overshoot but can be distracting if overused"
+    }
+  ]
+}

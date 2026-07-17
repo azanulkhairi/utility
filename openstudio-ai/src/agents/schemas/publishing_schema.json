@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Publishing Engine Output Schema",
+  "type": "object",
+  "required": ["outputDir", "files", "youtubeMetadata", "seoAnalysis", "thumbnailSpec", "packagePath", "processingTimeMs"],
+  "properties": {
+    "outputDir": { "type": "string" },
+    "files": { "type": "array", "items": { "type": "string" } },
+    "youtubeMetadata": {
+      "type": "object",
+      "required": ["title", "description", "tags", "chapters"],
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "chapters": { "type": "array", "items": { "type": "object", "properties": { "startTime": { "type": "integer" }, "title": { "type": "string" } } } },
+        "category": { "type": "string" },
+        "language": { "type": "string" },
+        "privacyStatus": { "type": "string" },
+        "madeForKids": { "type": "boolean" }
+      }
+    },
+    "seoAnalysis": { "type": "object" },
+    "thumbnailSpec": { "type": "object" },
+    "packagePath": { "type": "string" },
+    "processingTimeMs": { "type": "integer" }
+  }
+}

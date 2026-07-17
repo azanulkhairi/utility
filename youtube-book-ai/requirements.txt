@@ -1,0 +1,5 @@
+TTS>=0.22.0
+moviepy==2.1.2
+Pillow==10.4.0
+requests==2.32.3
+python-dotenv==1.1.0

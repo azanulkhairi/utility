@@ -1,0 +1,9 @@
+🚀 Cara Pakai Baru
+# Lihat daftar buku tersedia
+python main.py
+
+# Render buku tertentu
+python main.py --book "Ikigai"
+
+# Bahasa lain
+python main.py --book "Atomic Habits" --lang en

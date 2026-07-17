@@ -1,0 +1,199 @@
+npm run pipeline -- --topic "Apa yang Dilakukan Orang Sukses di 1 Jam Pertama Setelah Bangun Tidur? — Rutinitas pagi para CEO dan tokoh dunia" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Sering Menunda Pekerjaan Sampai Deadline? — Psikologi di balik procrastination" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Aturan 2 Menit yang Mengubah Hidupku — Trik produktivitas dari David Allen" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Fokus 10 Jam Tanpa Capek — Rahasia deep work dari Cal Newport" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Aplikasi yang Bikin Hari-harimu 2x Lebih Produktif — Rekomendasi tools terbaik 2026" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Multitasking Itu Bohong? — Ilmu di balik fokus tunggal" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Metode Pomodoro: Efektif atau Cuma Tren? — Uji sains di balik teknik ini" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Bangun Pagi Tanpa Rasa Malas — Kebiasaan yang diajarkan di sekolah bisnis" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Stop Menyusun To-Do List! — Kenapa sistem lebih penting dari daftar tugas" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Eisenhower Matrix: Cara Memilah Mana yang Penting dan Mendesak" --language id --duration 500 --type "Produktivitas & Manajemen Waktu" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Gaji UMR Gak Cukup? Berapa Biaya Hidup Ideal di Jakarta? — Finansial untuk anak muda" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tips Gampang Dapat Kerja (Kompetensi Karir Yang Harus Kamu Miliki)" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "10 Skill yang Paling Dicari Perusahaan di 2026 — Apa yang harus kamu pelajari sekarang?" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Karir atau Bisnis? Mana yang Lebih Menjanjikan untuk Masa Depan?" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Naik Jabatan Tanpa Menjilat Atasan — Strategi karir yang elegan" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Gagal Terus Dapat Pekerjaan? Mungkin Ini Penyebabnya — Psikologi wawancara kerja" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Orang Sukses Bukan yang Terpintar? — Pola pikir yang membedakan" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Networking Itu Gak Harus Sok Akrab — Cara membangun relasi yang tulus" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Gaji Besar vs Pekerjaan Impian — Dilema anak muda zaman now" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Resign atau Bertahan? — Tanda-tanda kamu harus pindah pekerjaan" --language id --duration 500 --type "Karir & Kesuksesan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Susah Ngobrol Karena Pemalu? Cara Mengatasi Kecemasan Sosial" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Overthinking? — Akar masalah dan cara menghentikannya" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Rasa Tidak Percaya Diri: Penyebab dan Solusi dari Psikolog" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mengelola Emosi Saat Lagi Marah — Teknik dari psikologi klinis" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mental Health di Tempat Kerja: Kenapa Penting dan Bagaimana Menjaganya" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Impostor Syndrome: Kenapa Kita Merasa Gak Layak Sukses?" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mengatasi Burnout Tanpa Harus Berhenti Bekerja" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Self-Healing: Mitos atau Fakta? — Pandangan dari psikolog" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Susah Move On? — Psikologi di balik hubungan yang berakhir" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Overthinking di Malam Hari: Cara Menghentikan Pikiran yang Berputar" --language id --duration 500 --type "Psikologi & Kesehatan Mental" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Orang Miskin & Menengah Terobsesi dengan iPhone? — Psikologi konsumsi" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Investasi Saham dari Nol — Panduan untuk pemula" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Psychology of Finance: Kenapa Kita Sulit Menabung?" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mencapai Kebebasan Finansial di Usia 30 — Langkah konkret" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Utang Konsumtif vs Utang Produktif: Mana yang Lebih Baik?" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Prinsip 50/30/20: Cara Mengatur Gaji Pertamamu" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Financial Mindset: Pola Pikir Orang Kaya vs Orang Miskin" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Investasi yang Aman untuk Anak Muda — Reksadana, Emas, atau Properti?" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Sulit Kaya Meski Gaji Besar? — Perangkap gaya hidup" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menabung Tanpa Rasa Tersiksa — Tips dari psikologi keuangan" --language id --duration 500 --type "Keuangan & Literasi Finansial" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Growth Mindset: Cara Mengubah Pola Pikir agar Terus Berkembang" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Takut Gagal? — Mengubah rasa takut menjadi energi" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membangun Kebiasaan yang Bertahan Lama — Ilmu di balik habit formation" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Disiplin Itu Bukan Lahir, Tapi Dibentuk — Metode praktis melatih diri" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Susah Berubah? — Hambatan psikologis dan cara mengatasinya" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Menemukan Tujuan Hidup: Panduan untuk yang Masih Bingung" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Self-Awareness: Kunci Sukses yang Sering Diabaikan" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Meningkatkan EQ (Kecerdasan Emosional) — Lebih penting dari IQ?" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Resiliensi: Cara Bangkit dari Kegagalan" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Menjadi Versi Terbaik Diri Sendiri, 1% Setiap Hari" --language id --duration 500 --type "Pengembangan Diri & Karakter" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kunci Komunikasi Efektif: Menjadi Asertif (Menyatakan Perasaan dengan Jujur)" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Berbicara di Depan Umum Tanpa Grogi — Tips dari public speaker" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Sulit Menolak Permintaan Orang Lain? — Seni mengatakan 'tidak'" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Hubungan yang Sehat: Ciri-ciri dan Cara Membangunnya" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Konflik di Tempat Kerja: Cara Menyelesaikan Tanpa Drama" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Pemalu Bukan Penghalang — Cara sukses bersosialisasi untuk introvert" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membaca Bahasa Tubuh Orang Lain — Psikologi komunikasi nonverbal" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Sering Salah Paham? — Hambatan komunikasi dan solusinya" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Membangun Relasi yang Berkualitas: Kualitas > Kuantitas" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mendengarkan dengan Empati — Skill yang jarang diajarkan" --language id --duration 500 --type "Hubungan Sosial & Komunikasi" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa Itu Hidup Seutuhnya? — Filosofi di balik Satu Persen" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Filsafat Stoisisme: Cara Tetap Tenang di Tengah Kekacauan" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Terus Mengejar Kebahagiaan? — Psikologi kebahagiaan" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Makna di Balik Kesuksesan: Apa yang Sebenarnya Kita Cari?" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Hedonisme vs Eudaimonia: Mana Jalan Menuju Hidup Bermakna?" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menemukan Passion yang Hilang — Refleksi untuk yang merasa hampa" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Takut Mati? — Filosofi tentang kematian dan kehidupan" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Hidup Minimalis: Lebih Sedikit Lebih Bahagia?" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Perlu Tujuan Hidup? — Pandangan dari berbagai filosofi" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Seni Menikmati Proses, Bukan Hanya Hasil" --language id --duration 500 --type "Filosofi & Makna Hidup" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Masalah Pendidikan Saat Ini — Evaluasi, Solusi, Ekspektasi" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Belajar Efektif yang Tidak Diajarkan di Sekolah" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Metode Feynman: Cara Belajar yang Membuatmu Paham Segala Hal" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Cepat Lupa Pelajaran? — Ilmu di balik memori dan lupa" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Belajar Sepanjang Hayat: Kenapa Penting di Era Perubahan Cepat" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Skill yang Tidak Diajarkan di Sekolah Tapi Penting untuk Hidup" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Meningkatkan Daya Ingat — Teknik dari neurosains" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kebiasaan Belajar Orang Pintar — Rahasia yang jarang dibagikan" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Pendidikan Formal vs Pendidikan Hidup: Mana yang Lebih Penting?" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membaca Buku dengan Cepat dan Paham Isinya" --language id --duration 500 --type "Pendidikan & Belajar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mengatur Waktu 24 Jam agar Lebih Produktif" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Kita Kecanduan Media Sosial? — Psikologi di balik scroll tanpa henti" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Digital Detox: Cara Melepas Ketergantungan pada Gadget" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tidur Berkualitas: Kenapa Penting dan Cara Mendapatkannya" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Olahraga dan Mental: Hubungan yang Jarang Disadari" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Makan Sehat di Tengah Kesibukan — Tips praktis untuk anak muda" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mengurangi Stres dengan Mindfulness — Teknik sederhana" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Butuh Me Time? — Pentingnya waktu untuk diri sendiri" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Work-Life Balance: Mitos atau Bisa Dicapai?" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Rutinitas Pagi yang Mengubah Hidup — Bukan cuma bangun pagi" --language id --duration 500 --type "Gaya Hidup & Keseharian" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kisah di Balik Channel YouTube dengan Pertumbuhan Tercepat di Dunia — Cerita Satu Persen" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tokoh Sukses yang Gagal Berkali-Kali — Pelajaran dari kegagalan mereka" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Dari Nol Menjadi Pemimpin — Perjalanan Founder Satu Persen" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cerita Orang yang Berhasil Keluar dari Zona Nyaman" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kenapa Mereka Berhasil dan Kita Belum? — Pola yang membedakan" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kisah Hidup yang Menginspirasi: Pelajaran dari Para Mentor" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Melawan Rasa Takut: Kisah Orang yang Berani Memulai" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kegagalan Terbesar yang Menjadi Bumerang Kesuksesan" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Perjalanan Mencari Jati Diri: Cerita yang Menggugah" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Satu Persen Setiap Hari: Bagaimana Perubahan Kecil Membawa Hasil Besar" --language id --duration 500 --type "Inspirasi & Kisah Sukses" --tone inspirational --audience general --watch

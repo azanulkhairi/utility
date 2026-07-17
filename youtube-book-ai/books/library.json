@@ -1,0 +1,346 @@
+[
+  {
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "summary_preview": "Imagine being able to predict your opponent's moves before they even make them. What if you could win without fighting?"
+  },
+  {
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "summary_preview": "What if the secret to inner peace has been known for nearly two thousand years?"
+  },
+  {
+    "title": "The Republic",
+    "author": "Plato",
+    "summary_preview": "What does a truly just society look like? Plato explores justice, leadership, and the nature of reality."
+  },
+  {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "summary_preview": "Is it better to be loved or feared? A Renaissance masterpiece on power and human nature."
+  },
+  {
+    "title": "Beyond Good and Evil",
+    "author": "Friedrich Nietzsche",
+    "summary_preview": "What if our deepest beliefs about morality are holding us back?"
+  },
+  {
+    "title": "Thus Spoke Zarathustra",
+    "author": "Friedrich Nietzsche",
+    "summary_preview": "A philosophical novel about the death of old values and the birth of a new way of being human."
+  },
+  {
+    "title": "As a Man Thinketh",
+    "author": "James Allen",
+    "summary_preview": "Your thoughts shape your character, your health, and your destiny. A short guide to mastering your mind."
+  },
+  {
+    "title": "The Science of Getting Rich",
+    "author": "Wallace D. Wattles",
+    "summary_preview": "There is a science to becoming rich that follows certain laws. Learn the principles of financial success."
+  },
+  {
+    "title": "The Analects",
+    "author": "Confucius",
+    "summary_preview": "What does it mean to live a virtuous life? The collected wisdom of China's greatest philosopher."
+  },
+  {
+    "title": "Tao Te Ching",
+    "author": "Lao Tzu",
+    "summary_preview": "The art of living simply, leading wisely, and acting without forcing."
+  },
+  {
+    "title": "The Autobiography of Benjamin Franklin",
+    "author": "Benjamin Franklin",
+    "summary_preview": "From a poor printer's apprentice to one of the most influential men in history."
+  },
+  {
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin",
+    "summary_preview": "The book that changed humanity's understanding of life itself."
+  },
+  {
+    "title": "The Wealth of Nations",
+    "author": "Adam Smith",
+    "summary_preview": "Why are some nations wealthy while others remain poor? The foundational text of modern economics."
+  },
+  {
+    "title": "The Enchiridion",
+    "author": "Epictetus",
+    "summary_preview": "A manual for living a life of tranquility, freedom, and inner strength."
+  },
+  {
+    "title": "The Nicomachean Ethics",
+    "author": "Aristotle",
+    "summary_preview": "What does it mean to live a good life? Aristotle's timeless guide to virtue and happiness."
+  },
+  {
+    "title": "The Poetics",
+    "author": "Aristotle",
+    "summary_preview": "The first and most influential analysis of what makes great storytelling."
+  },
+  {
+    "title": "On the Shortness of Life",
+    "author": "Seneca",
+    "summary_preview": "Life is long enough if you know how to use it. A Stoic wake-up call about time."
+  },
+  {
+    "title": "Moral Letters to Lucilius",
+    "author": "Seneca",
+    "summary_preview": "Timeless Stoic wisdom on anger, grief, wealth, and the art of living well."
+  },
+  {
+    "title": "The Consolation of Philosophy",
+    "author": "Boethius",
+    "summary_preview": "Written in prison, a profound dialogue about fate, free will, and the pursuit of happiness."
+  },
+  {
+    "title": "Confessions",
+    "author": "Saint Augustine",
+    "summary_preview": "The first great autobiography ever written. A journey from sin to spiritual awakening."
+  },
+  {
+    "title": "On the Nature of Things",
+    "author": "Lucretius",
+    "summary_preview": "A poetic exploration of the universe according to Epicurean philosophy."
+  },
+  {
+    "title": "The Genealogy of Morals",
+    "author": "Friedrich Nietzsche",
+    "summary_preview": "A deep dive into the origins of our moral concepts. Where does good and evil really come from?"
+  },
+  {
+    "title": "The Antichrist",
+    "author": "Friedrich Nietzsche",
+    "summary_preview": "A fierce critique of institutional religion and a call to rethink all values."
+  },
+  {
+    "title": "The World as Will and Representation",
+    "author": "Arthur Schopenhauer",
+    "summary_preview": "The world is driven by an endless striving force. Schopenhauer's masterpiece on desire and suffering."
+  },
+  {
+    "title": "The Social Contract",
+    "author": "Jean-Jacques Rousseau",
+    "summary_preview": "What makes a government legitimate? The ideas that inspired modern democracy."
+  },
+  {
+    "title": "Confessions of Jean-Jacques Rousseau",
+    "author": "Jean-Jacques Rousseau",
+    "summary_preview": "A brutally honest autobiography that changed how we think about the self."
+  },
+  {
+    "title": "The Discourse on Method",
+    "author": "René Descartes",
+    "summary_preview": "I think, therefore I am. The birth of modern philosophy in one small book."
+  },
+  {
+    "title": "Meditations on First Philosophy",
+    "author": "René Descartes",
+    "summary_preview": "Question everything. A radical journey from doubt to certainty."
+  },
+  {
+    "title": "The Critique of Pure Reason",
+    "author": "Immanuel Kant",
+    "summary_preview": "What can we truly know? Kant's revolution in philosophy explored."
+  },
+  {
+    "title": "Groundwork of the Metaphysics of Morals",
+    "author": "Immanuel Kant",
+    "summary_preview": "Act only according to that maxim by which you can at the same time will it to become a universal law."
+  },
+  {
+    "title": "An Enquiry Concerning Human Understanding",
+    "author": "David Hume",
+    "summary_preview": "A brilliant exploration of how the human mind really works."
+  },
+  {
+    "title": "Two Treatises of Government",
+    "author": "John Locke",
+    "summary_preview": "The foundation of classical liberalism. Life, liberty, and property explained."
+  },
+  {
+    "title": "The Problems of Philosophy",
+    "author": "Bertrand Russell",
+    "summary_preview": "The most accessible introduction to the deepest questions of philosophy."
+  },
+  {
+    "title": "The Spirit of Laws",
+    "author": "Montesquieu",
+    "summary_preview": "The book that inspired the separation of powers in modern government."
+  },
+  {
+    "title": "Self-Reliance and Other Essays",
+    "author": "Ralph Waldo Emerson",
+    "summary_preview": "Trust thyself. Emerson's call to independent thinking and authentic living."
+  },
+  {
+    "title": "Walden",
+    "author": "Henry David Thoreau",
+    "summary_preview": "Two years of simple living in the woods. A timeless lesson in intentional life."
+  },
+  {
+    "title": "Civil Disobedience",
+    "author": "Henry David Thoreau",
+    "summary_preview": "When is it right to break the law? The essay that inspired Gandhi and Martin Luther King."
+  },
+  {
+    "title": "The Way to Wealth",
+    "author": "Benjamin Franklin",
+    "summary_preview": "Timeless financial wisdom from America's original self-made man."
+  },
+  {
+    "title": "Self-Help",
+    "author": "Samuel Smiles",
+    "summary_preview": "The book that launched the entire self-help genre. Character, industry, and perseverance."
+  },
+  {
+    "title": "Pushing to the Front",
+    "author": "Orison Swett Marden",
+    "summary_preview": "How ordinary people achieve extraordinary success through determination."
+  },
+  {
+    "title": "The Interpretation of Dreams",
+    "author": "Sigmund Freud",
+    "summary_preview": "The book that unlocked the hidden world of the unconscious mind."
+  },
+  {
+    "title": "The Psychopathology of Everyday Life",
+    "author": "Sigmund Freud",
+    "summary_preview": "Why do we forget names and misplace things? Freud on the hidden meanings of everyday mistakes."
+  },
+  {
+    "title": "Totem and Taboo",
+    "author": "Sigmund Freud",
+    "summary_preview": "Freud applies psychoanalysis to the origins of religion, morality, and society."
+  },
+  {
+    "title": "The Crowd",
+    "author": "Gustave Le Bon",
+    "summary_preview": "Why do people think and act differently in crowds? The psychology of collective behavior."
+  },
+  {
+    "title": "The Principles of Psychology",
+    "author": "William James",
+    "summary_preview": "The masterpiece that established psychology as a modern science."
+  },
+  {
+    "title": "The Varieties of Religious Experience",
+    "author": "William James",
+    "summary_preview": "A groundbreaking exploration of what religious experiences tell us about the human mind."
+  },
+  {
+    "title": "Pragmatism",
+    "author": "William James",
+    "summary_preview": "What if truth is simply what works? A practical philosophy for everyday life."
+  },
+  {
+    "title": "Up from Slavery",
+    "author": "Booker T. Washington",
+    "summary_preview": "Born into slavery, rose to become one of America's greatest educators."
+  },
+  {
+    "title": "The Story of My Life",
+    "author": "Helen Keller",
+    "summary_preview": "The inspiring true story of a deaf-blind woman who learned to read, write, and change the world."
+  },
+  {
+    "title": "Narrative of the Life of Frederick Douglass",
+    "author": "Frederick Douglass",
+    "summary_preview": "A powerful firsthand account of slavery and the fight for freedom."
+  },
+  {
+    "title": "The Descent of Man",
+    "author": "Charles Darwin",
+    "summary_preview": "Darwin applies evolution to human beings. Where we came from and what makes us human."
+  },
+  {
+    "title": "The Expression of Emotions in Man and Animals",
+    "author": "Charles Darwin",
+    "summary_preview": "Why do we smile, frown, and cry? Darwin's forgotten masterpiece on human emotion."
+  },
+  {
+    "title": "The Voyage of the Beagle",
+    "author": "Charles Darwin",
+    "summary_preview": "The five-year journey that led to the theory of evolution. A travel adventure and science story."
+  },
+  {
+    "title": "The Autobiography of Charles Darwin",
+    "author": "Charles Darwin",
+    "summary_preview": "Darwin's own account of his life, his doubts, and his revolutionary ideas."
+  },
+  {
+    "title": "The Theory of Moral Sentiments",
+    "author": "Adam Smith",
+    "summary_preview": "Before The Wealth of Nations, Smith explored what makes humans moral beings."
+  },
+  {
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx",
+    "summary_preview": "The most influential political pamphlet ever written. Workers of the world unite!"
+  },
+  {
+    "title": "Relativity: The Special and General Theory",
+    "author": "Albert Einstein",
+    "summary_preview": "Einstein explains his revolutionary theory in his own words."
+  },
+  {
+    "title": "The Theory of the Leisure Class",
+    "author": "Thorstein Veblen",
+    "summary_preview": "Why do we buy expensive things we don't need? The classic book on conspicuous consumption."
+  },
+  {
+    "title": "Pensées",
+    "author": "Blaise Pascal",
+    "summary_preview": "A mathematician's profound thoughts on faith, reason, and the human condition."
+  },
+  {
+    "title": "The Education of Henry Adams",
+    "author": "Henry Adams",
+    "summary_preview": "A brilliant autobiography that is also a meditation on the failings of modern education."
+  },
+  {
+    "title": "The Will to Believe",
+    "author": "William James",
+    "summary_preview": "When is it rational to believe without sufficient evidence? A defense of faith and action."
+  },
+  {
+    "title": "The Advancement of Learning",
+    "author": "Francis Bacon",
+    "summary_preview": "Knowledge is power. Bacon's vision of science as the key to human progress."
+  },
+  {
+    "title": "The Life of Samuel Johnson",
+    "author": "James Boswell",
+    "summary_preview": "The greatest biography in the English language. A vivid portrait of a literary giant."
+  },
+  {
+    "title": "Character",
+    "author": "Samuel Smiles",
+    "summary_preview": "A guide to building the inner qualities that lead to a successful and meaningful life."
+  },
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "summary_preview": "Ever feel like you're chasing a dream but getting nowhere? The truth is, it’s not about the destinat",
+    "filename": "20260716_210913.mp4"
+  },
+  {
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "summary_preview": "Ever feel like you're chasing your tail, setting massive goals but never quite reaching them? What i",
+    "filename": "20260717_115950.mp4"
+  },
+  {
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "summary_preview": "Ever feel like you're chasing a dream but getting nowhere? What if I told you the secret isn’t about",
+    "filename": "20260717_172123.mp4"
+  },
+  {
+    "title": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "summary_preview": "Ever feel like you're pushing against the world? It’s not about winning arguments; it’s about connec",
+    "filename": "20260717_184308.mp4"
+  }
+]

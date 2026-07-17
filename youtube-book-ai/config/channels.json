@@ -1,0 +1,29 @@
+{
+  "channels": [
+    {
+      "name": "BukuPintar",
+      "language": "en",
+      "category": "self-improvement",
+      "video_length_seconds": 180,
+      "tts_lang": "en",
+      "tts_voice": "en-US-JennyNeural",
+      "manim_theme": "colorful",
+      "theme": {
+        "bg_color": "1a1a2e",
+        "accent_color": "e94560",
+        "font_color": "ffffff"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "ollama",
+    "ollama_url": "http://localhost:11434",
+    "ollama_model": "gemma3:12b",
+    "ollama_options": {
+      "temperature": 0.7,
+      "num_predict": 131072
+    }
+  },
+  "output_dir": "D:\\Project\\youtube-book-ai\\output",
+  "books_dir": "D:\\Project\\youtube-book-ai\\books"
+}

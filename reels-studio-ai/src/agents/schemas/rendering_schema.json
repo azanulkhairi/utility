@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Rendering Engine Output Schema",
+  "type": "object",
+  "required": ["outputPath", "duration", "resolution", "frameRate", "fileSizeBytes", "codec", "audioCodec", "gpuAccelerated", "processingTimeMs", "stages"],
+  "properties": {
+    "outputPath": { "type": "string" },
+    "duration": { "type": "number" },
+    "resolution": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" }
+      }
+    },
+    "frameRate": { "type": "integer" },
+    "fileSizeBytes": { "type": "integer" },
+    "codec": { "type": "string" },
+    "audioCodec": { "type": "string" },
+    "gpuAccelerated": { "type": "boolean" },
+    "processingTimeMs": { "type": "integer" },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "status", "durationMs", "detail"],
+        "properties": {
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["passed", "failed", "skipped"] },
+          "durationMs": { "type": "integer" },
+          "detail": { "type": "string" }
+        }
+      }
+    }
+  }
+}

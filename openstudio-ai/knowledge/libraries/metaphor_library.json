@@ -1,0 +1,149 @@
+{
+  "library": "metaphor_library",
+  "version": "1.0.0",
+  "description": "Visual metaphors, symbols, and allegorical techniques for storytelling",
+  "metaphors": [
+    {
+      "id": "broken_mirror",
+      "concept": "fractured_identity",
+      "description": "Broken mirror reflecting character's fragmented sense of self",
+      "visual_approach": "Close-up of face reflected in cracked mirror, multiple reflections",
+      "emotion": "confusion, identity_crisis, fragmentation",
+      "cinematic_examples": ["Black Swan", "Poltergeist", "Enter the Void"],
+      "difficulty": "medium",
+      "confidence": 0.90,
+      "reasoning": "Broken mirrors universally symbolize fractured identity through literal visual fragmentation"
+    },
+    {
+      "id": "rising_from_water",
+      "concept": "rebirth_transformation",
+      "description": "Character emerging from water symbolizes rebirth or transformation",
+      "visual_approach": "Slow-motion rise from underwater, water streaming off face",
+      "emotion": "rebirth, renewal, transformation",
+      "cinematic_examples": ["The Shape of Water", "Birth scene in The Matrix", "Rises from river in The Mission"],
+      "difficulty": "medium",
+      "confidence": 0.93,
+      "reasoning": "Water immersion and emergence is a universal symbol of death and rebirth across cultures"
+    },
+    {
+      "id": "bird_flight",
+      "concept": "freedom_escape",
+      "description": "Birds taking flight or bird's eye view of open landscape",
+      "visual_approach": "Cut from caged bird to birds flying free, or character looking at sky",
+      "emotion": "freedom, release, hope",
+      "cinematic_examples": ["The Shawshank Redemption final shot", "Birdman", "Forrest Gump feather"],
+      "difficulty": "easy",
+      "confidence": 0.94,
+      "reasoning": "Birds in flight are the most universally recognized symbol of freedom and escape from constraints"
+    },
+    {
+      "id": "rain",
+      "concept": "sadness_cleansing_emotional_release",
+      "description": "Rain in scenes of sadness or emotional breakthrough",
+      "visual_approach": "Character in rain, rain on windows, rain washing away",
+      "emotion": "sadness, catharsis, emotional release",
+      "cinematic_examples": ["Blade Runner tears in rain", "The Notebook kiss in rain", "Singin' in the Rain"],
+      "difficulty": "easy",
+      "confidence": 0.95,
+      "reasoning": "Rain universally symbolizes both sadness/sorrow and cleansing/rebirth depending on context"
+    },
+    {
+      "id": "crossroads",
+      "concept": "life_decision_choice",
+      "description": "Character at a literal crossroads or fork in path",
+      "visual_approach": "High angle of intersecting paths, character standing at center",
+      "emotion": "indecision, fateful_moment, choice",
+      "cinematic_examples": ["O Brother Where Art Thou", "The Matrix red/blue pill", "Detour signs"],
+      "difficulty": "easy",
+      "confidence": 0.92,
+      "reasoning": "Crossroads are a universal visual shorthand for a moment of important decision or fateful choice"
+    },
+    {
+      "id": "clock_watching",
+      "concept": "time_pressure_mortality",
+      "description": "Repeated cuts to clocks or time-lapse of shadows moving",
+      "visual_approach": "Insert shots of clocks, watches, hourglasses, time-lapse",
+      "emotion": "urgency, anxiety, mortality_awareness",
+      "cinematic_examples": ["High Noon clocks", "Inception time constraints", "The Hours clocks"],
+      "difficulty": "easy",
+      "confidence": 0.91,
+      "reasoning": "Clock imagery creates immediate tension around time running out and mortality awareness"
+    },
+    {
+      "id": "door_opening",
+      "concept": "opportunity_new_beginning",
+      "description": "Door opening to bright light or new landscape",
+      "visual_approach": "POV of door opening to bright light, character walking through doorway",
+      "emotion": "hope, opportunity, transition",
+      "cinematic_examples": ["The Truman Show door", "Indiana Jones door openings", "Pan's Labyrinth"],
+      "difficulty": "easy",
+      "confidence": 0.93,
+      "reasoning": "Doorways are universal thresholds between states of being, representing opportunity and change"
+    },
+    {
+      "id": "falling",
+      "concept": "loss_of_control_downfall",
+      "description": "Character falling or imagery of falling objects",
+      "visual_approach": "Slow-motion fall, falling from height, objects dropping in slow motion",
+      "emotion": "loss of control, failure, descent",
+      "cinematic_examples": ["Vertigo falling effect", "The Matrix falling backwards", "Inception hallway fall"],
+      "difficulty": "medium",
+      "confidence": 0.92,
+      "reasoning": "Falling is a primal human fear representing loss of control, status, or moral descent"
+    },
+    {
+      "id": "light_in_darkness",
+      "concept": "hope_in_despair",
+      "description": "Small light source in otherwise dark scene",
+      "visual_approach": "Single candle, flashlight, distant light in darkness",
+      "emotion": "hope, survival, guidance",
+      "cinematic_examples": ["The Road light", "Life of Pi", "The Lighthouse beam"],
+      "difficulty": "easy",
+      "confidence": 0.96,
+      "reasoning": "Light in darkness is the most primal visual metaphor for hope, found in virtually all storytelling traditions"
+    },
+    {
+      "id": "reflection",
+      "concept": "self_examination_truth",
+      "description": "Character looking at their own reflection or seeing truth in reflection",
+      "visual_approach": "Mirror shots, water reflections, window reflections",
+      "emotion": "introspection, truth_acceptance, dual_identity",
+      "cinematic_examples": ["Taxi Driver mirror scene", "Black Swan mirrors", "The Double Life of Veronique"],
+      "difficulty": "medium",
+      "confidence": 0.91,
+      "reasoning": "Reflections force characters to confront their true self, creating powerful moments of self-examination"
+    },
+    {
+      "id": "window_gazing",
+      "concept": "longing_isolation_observation",
+      "description": "Character looking out window or seen through window",
+      "visual_approach": "Shot from outside window, character profile against window",
+      "emotion": "loneliness, longing, contemplation",
+      "cinematic_examples": ["Lost in Translation window scene", "The Apartment", "Rear Window"],
+      "difficulty": "easy",
+      "confidence": 0.94,
+      "reasoning": "Windows frame characters as observers or observed, creating voyeuristic tension and isolation"
+    },
+    {
+      "id": "train_departure",
+      "concept": "journey_change_leaving_behind",
+      "description": "Train departing or arriving, character on train looking out",
+      "visual_approach": "Train pulling away from station, POV from train window",
+      "emotion": "change, journey, leaving_behind, anticipation",
+      "cinematic_examples": ["Before Sunrise train", "The Darjeeling Limited", "Snowpiercer"],
+      "difficulty": "easy",
+      "confidence": 0.89,
+      "reasoning": "Trains symbolize literal and metaphorical journeys, transition between places and states of being"
+    }
+  ],
+  "color_symbolism": [
+    { "color": "red", "meanings": ["danger", "passion", "love", "anger", "revolution", "martyrdom"] },
+    { "color": "blue", "meanings": ["calm", "sadness", "truth", "heaven", "water", "technology"] },
+    { "color": "green", "meanings": ["nature", "jealousy", "growth", "money", "fertility", "poison"] },
+    { "color": "yellow", "meanings": ["joy", "cowardice", "warning", "intellect", "sunshine", "decay"] },
+    { "color": "white", "meanings": ["purity", "death", "innocence", "emptiness", "new_beginning", "surrender"] },
+    { "color": "black", "meanings": ["death", "power", "elegance", "evil", "mystery", "void"] },
+    { "color": "purple", "meanings": ["royalty", "mystery", "spirituality", "luxury", "magic"] },
+    { "color": "gold", "meanings": ["wealth", "divinity", "success", "glory", "corruption"] }
+  ]
+}

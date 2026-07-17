@@ -1,0 +1,57 @@
+"""
+Asset Download Priority Levels and Estimated Asset Count Targets.
+Priority 1 = Essential, 2 = Frequently Used, 3 = Occasional, 4 = Rare.
+Counts represent estimated total library size per category.
+"""
+
+DOWNLOAD_PRIORITY = {
+    "reading_studying": {"level": 1, "label": "Essential Assets", "videos_target": 400, "images_target": 200},
+    "writing_journaling": {"level": 1, "label": "Essential Assets", "videos_target": 350, "images_target": 150},
+    "deep_work_focus": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+    "learning_education": {"level": 1, "label": "Essential Assets", "videos_target": 400, "images_target": 200},
+    "thinking_reflection": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+    "research_analysis": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "note_taking": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "meditation_mindfulness": {"level": 1, "label": "Essential Assets", "videos_target": 350, "images_target": 150},
+    "self_reflection": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+    "morning_routine": {"level": 1, "label": "Essential Assets", "videos_target": 350, "images_target": 150},
+    "habits_routine": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+    "discipline_willpower": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "mindset_psychology": {"level": 1, "label": "Essential Assets", "videos_target": 350, "images_target": 200},
+    "minimalism_simplicity": {"level": 2, "label": "Frequently Used Assets", "videos_target": 200, "images_target": 150},
+    "calm_relaxation": {"level": 2, "label": "Frequently Used Assets", "videos_target": 300, "images_target": 150},
+    "workspace_desk": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+    "productivity_efficiency": {"level": 1, "label": "Essential Assets", "videos_target": 350, "images_target": 150},
+    "goal_setting_planning": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+    "time_management": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "problem_solving": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "decision_making": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "creativity_brainstorming": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "meeting_collaboration": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "presentation_public_speaking": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "leadership_management": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "money_finance": {"level": 1, "label": "Essential Assets", "videos_target": 350, "images_target": 200},
+    "investment_trading": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 150},
+    "saving_budgeting": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 150},
+    "business_growth": {"level": 2, "label": "Frequently Used Assets", "videos_target": 300, "images_target": 150},
+    "exercise_fitness": {"level": 2, "label": "Frequently Used Assets", "videos_target": 300, "images_target": 150},
+    "healthy_eating_nutrition": {"level": 2, "label": "Frequently Used Assets", "videos_target": 300, "images_target": 150},
+    "sleep_rest": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "walking_movement": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "yoga_stretching": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "success_achievement": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+    "failure_resilience": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "motivation_inspiration": {"level": 1, "label": "Essential Assets", "videos_target": 400, "images_target": 200},
+    "goal_achievement": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "celebration_reward": {"level": 3, "label": "Occasional Assets", "videos_target": 150, "images_target": 80},
+    "coffee_break": {"level": 3, "label": "Occasional Assets", "videos_target": 200, "images_target": 100},
+    "nature_outdoors": {"level": 1, "label": "Essential Assets", "videos_target": 600, "images_target": 300},
+    "urban_life_city": {"level": 2, "label": "Frequently Used Assets", "videos_target": 350, "images_target": 150},
+    "travel_exploration": {"level": 3, "label": "Occasional Assets", "videos_target": 250, "images_target": 150},
+    "evening_routine": {"level": 2, "label": "Frequently Used Assets", "videos_target": 250, "images_target": 100},
+    "home_interior": {"level": 3, "label": "Occasional Assets", "videos_target": 250, "images_target": 150},
+    "technology_digital": {"level": 2, "label": "Frequently Used Assets", "videos_target": 300, "images_target": 150},
+    "philosophy_contemplation": {"level": 1, "label": "Essential Assets", "videos_target": 300, "images_target": 150},
+}
+
+ASSET_COUNTS = {slug: data["videos_target"] + data["images_target"] for slug, data in DOWNLOAD_PRIORITY.items()}

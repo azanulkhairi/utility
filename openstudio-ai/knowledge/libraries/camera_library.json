@@ -1,0 +1,345 @@
+{
+  "library": "camera_library",
+  "version": "1.0.0",
+  "description": "Comprehensive camera techniques, shot types, movements, and angles",
+  "shot_types": [
+    {
+      "id": "extreme_wide",
+      "name": "Extreme Wide Shot (EWS)",
+      "description": "Subject is very small in frame, environment dominates",
+      "focal_length": "14-24mm",
+      "usage": "Establishing location, showing scale, isolation",
+      "emotional_impact": "awe, insignificance, grandeur",
+      "when_to_use": "Opening of scenes, landscape reveals, epic moments",
+      "when_to_avoid": "Intimate moments, detail needs, dialogue",
+      "confidence": 0.95,
+      "reasoning": "Extreme wide shots create maximum environmental context and emotional distance from subject"
+    },
+    {
+      "id": "wide",
+      "name": "Wide Shot (WS)",
+      "description": "Subject fills frame but environment still visible",
+      "focal_length": "24-35mm",
+      "usage": "Full body shots, group scenes, action",
+      "emotional_impact": "context, freedom, vulnerability",
+      "when_to_use": "Introducing characters, showing action, scene setting",
+      "when_to_avoid": "Emotional close moments, detailed reactions",
+      "confidence": 0.96,
+      "reasoning": "Wide shots balance subject visibility with environmental context, essential for scene geography"
+    },
+    {
+      "id": "medium_wide",
+      "name": "Medium Wide Shot (MWS)",
+      "description": "Frames from knees up, also called American shot",
+      "focal_length": "35-50mm",
+      "usage": "Dialogue scenes, westerns, standing conversations",
+      "emotional_impact": "balanced, neutral observation",
+      "when_to_use": "Group dialogue, showing body language, action sequences",
+      "when_to_avoid": "Intimate emotional moments, detail emphasis",
+      "confidence": 0.92,
+      "reasoning": "Medium wide shots capture body language while maintaining some environmental context"
+    },
+    {
+      "id": "medium",
+      "name": "Medium Shot (MS)",
+      "description": "Frames from waist up, standard dialogue shot",
+      "focal_length": "50-85mm",
+      "usage": "Conversations, interviews, reactions",
+      "emotional_impact": "neutral, conversational, engaging",
+      "when_to_use": "Two-person dialogue, interviews, moderate emotional moments",
+      "when_to_avoid": "High emotion climax, establishing context",
+      "confidence": 0.97,
+      "reasoning": "Medium shots are the standard conversational framing, balancing subject and context naturally"
+    },
+    {
+      "id": "medium_close",
+      "name": "Medium Close Up (MCU)",
+      "description": "Frames from chest up, also called two-button shot",
+      "focal_length": "85-100mm",
+      "usage": "Emphasizing facial expressions while showing shoulders",
+      "emotional_impact": "intimate, engaging, personal",
+      "when_to_use": "Emotional dialogue, personal revelations, speaker emphasis",
+      "when_to_avoid": "Action sequences, group dynamics",
+      "confidence": 0.93,
+      "reasoning": "Medium close-ups draw focus to facial expressions while maintaining slight environmental context"
+    },
+    {
+      "id": "close_up",
+      "name": "Close Up (CU)",
+      "description": "Fills frame with face or object detail",
+      "focal_length": "100-135mm",
+      "usage": "Emotional reactions, details, emphasis",
+      "emotional_impact": "intense, confrontational, revealing",
+      "when_to_use": "Emotional climax, reaction shots, product details",
+      "when_to_avoid": "Scene establishment, group dynamics, action wide",
+      "confidence": 0.98,
+      "reasoning": "Close-ups create maximum emotional intensity by filling the frame with the subject's expression"
+    },
+    {
+      "id": "extreme_close_up",
+      "name": "Extreme Close Up (ECU)",
+      "description": "Isolates a specific detail like eyes or mouth",
+      "focal_length": "135-200mm",
+      "usage": "Dramatic emphasis, symbolic details, tension",
+      "emotional_impact": "intense, uncomfortable, revealing",
+      "when_to_use": "Tension building, symbolic moments, emotional peak",
+      "when_to_avoid": "Casual conversation, scene setting",
+      "confidence": 0.91,
+      "reasoning": "Extreme close-ups create intimate tension by focusing on minute details, used sparingly for maximum impact"
+    },
+    {
+      "id": "over_shoulder",
+      "name": "Over the Shoulder (OTS)",
+      "description": "Shoots from behind one character's shoulder toward another",
+      "focal_length": "50-85mm",
+      "usage": "Dialogue, conversation perspective",
+      "emotional_impact": "perspective, connection, eavesdropping",
+      "when_to_use": "Dialogue scenes, power dynamics, conversation context",
+      "when_to_avoid": "Solo moments, establishing shots",
+      "confidence": 0.94,
+      "reasoning": "Over-the-shoulder shots establish spatial relationships and power dynamics in conversations"
+    },
+    {
+      "id": "point_of_view",
+      "name": "Point of View (POV)",
+      "description": "Shows what character sees from their perspective",
+      "focal_length": "24-50mm",
+      "usage": "Immersive perspective, subjective experience",
+      "emotional_impact": "immersive, subjective, empathetic",
+      "when_to_use": "First-person experiences, subjective moments, discovery",
+      "when_to_avoid": "Objective narration, group scenes",
+      "confidence": 0.89,
+      "reasoning": "POV shots create maximum viewer immersion by aligning their perspective with the character"
+    },
+    {
+      "id": "two_shot",
+      "name": "Two Shot",
+      "description": "Two subjects in frame together",
+      "focal_length": "35-50mm",
+      "usage": "Relationship scenes, duos, conversations",
+      "emotional_impact": "relationship, connection, comparison",
+      "when_to_use": "Establishing relationship dynamics, duo scenes, interviews",
+      "when_to_avoid": "Individual emphasis, isolation themes",
+      "confidence": 0.93,
+      "reasoning": "Two shots visually establish relationship dynamics between characters in a single frame"
+    }
+  ],
+  "camera_movements": [
+    {
+      "id": "dolly_in",
+      "name": "Dolly In",
+      "description": "Camera moves physically toward subject",
+      "technique": "Track and dolly, or stabilizer",
+      "effect": "Increases intimacy, tension, or importance",
+      "emotional_impact": "intrusion, emphasis, realization",
+      "speed_variations": { "slow": "contemplative", "medium": "engaging", "fast": "impactful" },
+      "confidence": 0.96,
+      "reasoning": "Dolly in creates physical approach that psychologically signals increasing importance or intimacy"
+    },
+    {
+      "id": "dolly_out",
+      "name": "Dolly Out",
+      "description": "Camera moves physically away from subject",
+      "technique": "Track and dolly, or stabilizer",
+      "effect": "Decreases intensity, reveals context, creates isolation",
+      "emotional_impact": "release, isolation, reveal",
+      "speed_variations": { "slow": "abandonment", "medium": "transition", "fast": "escape" },
+      "confidence": 0.95,
+      "reasoning": "Dolly out creates psychological distance and can reveal contextual information"
+    },
+    {
+      "id": "pan",
+      "name": "Pan (Left/Right)",
+      "description": "Camera rotates horizontally on fixed axis",
+      "technique": "Tripod head rotation",
+      "effect": "Reveals space, follows movement, connects elements",
+      "emotional_impact": "discovery, scanning, connection",
+      "speed_variations": { "slow": "observation", "medium": "following", "fast": "searching" },
+      "confidence": 0.94,
+      "reasoning": "Panning mimics head-turning movement, natural for revealing space or following subjects"
+    },
+    {
+      "id": "tilt",
+      "name": "Tilt (Up/Down)",
+      "description": "Camera rotates vertically on fixed axis",
+      "technique": "Tripod head rotation",
+      "effect": "Reveals height, introduces subject from bottom up",
+      "emotional_impact": "discovery, scale, judgment",
+      "speed_variations": { "slow": "reverence", "medium": "introduction", "fast": "surprise" },
+      "confidence": 0.92,
+      "reasoning": "Tilting naturally reveals vertical space and can create power dynamics through direction"
+    },
+    {
+      "id": "track",
+      "name": "Tracking Shot",
+      "description": "Camera moves parallel to subject movement",
+      "technique": "Dolly tracks, stabilizer, gimbal",
+      "effect": "Follows action, creates dynamic movement",
+      "emotional_impact": "engagement, journey, momentum",
+      "speed_variations": { "slow": "stalking", "medium": "journey", "fast": "chase" },
+      "confidence": 0.93,
+      "reasoning": "Tracking shots maintain subject focus while creating dynamic spatial movement"
+    },
+    {
+      "id": "crane",
+      "name": "Crane Shot",
+      "description": "Camera moves vertically up or down",
+      "technique": "Crane, jib, or drone",
+      "effect": "Reveals scale, grand perspective, transcendence",
+      "emotional_impact": "awe, freedom, overview",
+      "speed_variations": { "slow": "revelation", "medium": "elevation", "fast": "escape" },
+      "confidence": 0.90,
+      "reasoning": "Crane shots provide god-like perspective, often used for grand reveals or transcendence"
+    },
+    {
+      "id": "handheld",
+      "name": "Handheld",
+      "description": "Camera held by operator, intentional instability",
+      "technique": "Shoulder rig, handheld, no stabilization",
+      "effect": "Documentary feel, urgency, realism",
+      "emotional_impact": "immediacy, chaos, intimacy",
+      "intensity_variations": { "subtle": "documentary", "moderate": "tension", "aggressive": "chaos" },
+      "confidence": 0.95,
+      "reasoning": "Handheld creates visceral immediacy and documentary realism through natural human instability"
+    },
+    {
+      "id": "steadicam",
+      "name": "Steadicam / Gimbal",
+      "description": "Smooth stabilized movement following subject",
+      "technique": "Steadicam rig, gimbal, vest",
+      "effect": "Smooth fluid movement, ghost-like following",
+      "emotional_impact": "dreamlike, observation, journey",
+      "speed_variations": { "slow": "dream", "medium": "following", "fast": "pursuit" },
+      "confidence": 0.94,
+      "reasoning": "Steadicam creates supernatural smoothness that allows intimate following without documentary shake"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "description": "Focal length change without camera movement",
+      "technique": "Zoom lens adjustment",
+      "effect": "Rapid perspective change, pulls attention",
+      "emotional_impact": "realization, emphasis, disorientation",
+      "speed_variations": { "slow": "creepy", "medium": "emphasis", "fast": "impact" },
+      "confidence": 0.88,
+      "reasoning": "Zoom creates artificial attention shift, often used for realization moments or emphasis"
+    },
+    {
+      "id": "dutch_angle",
+      "name": "Dutch Angle / Canted Shot",
+      "description": "Camera tilted on roll axis",
+      "technique": "Tripod head tilt or handheld",
+      "effect": "Disorientation, unease, psychological disturbance",
+      "emotional_impact": "unease, imbalance, tension",
+      "intensity_variations": { "subtle": "slight unease", "moderate": "tension", "extreme": "chaos" },
+      "confidence": 0.91,
+      "reasoning": "Dutch angles create psychological disorientation by breaking the expected horizontal horizon"
+    }
+  ],
+  "camera_angles": [
+    {
+      "id": "eye_level",
+      "name": "Eye Level",
+      "description": "Camera at subject's eye height",
+      "angle": "0_degrees",
+      "effect": "Neutral, equal, natural perspective",
+      "emotional_impact": "neutrality, equality, documentary",
+      "when_to_use": "Standard dialogue, interviews, neutral narration",
+      "confidence": 0.97,
+      "reasoning": "Eye level is the default human perspective, creating natural and neutral observation"
+    },
+    {
+      "id": "low_angle",
+      "name": "Low Angle",
+      "description": "Camera below subject, looking up",
+      "angle": "15-45_degrees_up",
+      "effect": "Subject appears powerful, dominant, imposing",
+      "emotional_impact": "power, threat, awe, dominance",
+      "when_to_use": "Hero introductions, villain reveals, monumental moments",
+      "confidence": 0.96,
+      "reasoning": "Low angles psychologically make subjects appear larger and more powerful by mimicking child's perspective"
+    },
+    {
+      "id": "high_angle",
+      "name": "High Angle",
+      "description": "Camera above subject, looking down",
+      "angle": "15-45_degrees_down",
+      "effect": "Subject appears vulnerable, weak, small",
+      "emotional_impact": "vulnerability, inferiority, surveillance",
+      "when_to_use": "Showing defeat, vulnerability, overview perspective",
+      "confidence": 0.95,
+      "reasoning": "High angles diminish subjects psychologically, making them appear smaller and more vulnerable"
+    },
+    {
+      "id": "bird_eye",
+      "name": "Bird's Eye / Top Down",
+      "description": "Camera directly above, 90 degrees",
+      "angle": "90_degrees_down",
+      "effect": "Abstract, omniscient, pattern recognition",
+      "emotional_impact": "detachment, overview, god perspective",
+      "when_to_use": "Establishing layout, abstract patterns, transitional shots",
+      "confidence": 0.88,
+      "reasoning": "Bird's eye view creates complete detachment and omniscient perspective, useful for spatial understanding"
+    },
+    {
+      "id": "worm_eye",
+      "name": "Worm's Eye",
+      "description": "Extreme low angle from ground level",
+      "angle": "80-90_degrees_up",
+      "effect": "Extreme power dynamic, overwhelming scale",
+      "emotional_impact": "insignificance, overwhelming power",
+      "when_to_use": "Skyscrapers, giant subjects, overwhelming moments",
+      "confidence": 0.86,
+      "reasoning": "Worm's eye view maximizes power differential by placing viewer at ground level looking up"
+    },
+    {
+      "id": "dutch",
+      "name": "Dutch Angle / Canted",
+      "description": "Camera tilted on roll axis",
+      "angle": "15-45_degrees_tilt",
+      "effect": "Disorientation, psychological unease",
+      "emotional_impact": "imbalance, tension, madness",
+      "when_to_use": "Psychological distress, drug scenes, thriller tension",
+      "confidence": 0.90,
+      "reasoning": "Dutch angles break visual expectations of horizontal stability, creating psychological tension"
+    }
+  ],
+  "lens_characteristics": [
+    {
+      "focal_length": "14-24mm",
+      "type": "Ultra Wide",
+      "characteristics": ["extreme depth of field", "distorted perspective", "exaggerated scale"],
+      "usage": "Epic landscapes, cramped spaces, dramatic perspectives"
+    },
+    {
+      "focal_length": "24-35mm",
+      "type": "Wide",
+      "characteristics": ["deep focus", "environmental context", "slight distortion"],
+      "usage": "Establishing shots, documentaries, environmental portraits"
+    },
+    {
+      "focal_length": "35-50mm",
+      "type": "Standard/Normal",
+      "characteristics": ["natural perspective", "neutral", "human eye equivalent"],
+      "usage": "Dialogue scenes, general purpose, documentary"
+    },
+    {
+      "focal_length": "50-85mm",
+      "type": "Short Telephoto",
+      "characteristics": ["flattering compression", "good bokeh", "portrait ideal"],
+      "usage": "Portraits, interviews, close-ups"
+    },
+    {
+      "focal_length": "85-135mm",
+      "type": "Medium Telephoto",
+      "characteristics": ["strong compression", "shallow depth of field", "intimate"],
+      "usage": "Close-ups, emotional moments, sports"
+    },
+    {
+      "focal_length": "135-200mm+",
+      "type": "Long Telephoto",
+      "characteristics": ["extreme compression", "very shallow depth of field", "distant subject"],
+      "usage": "Wildlife, paparazzi, sports, surveillance aesthetic"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+# ==================== KATEGORI 1: Tokoh Sejarah, Politik, & Tirani Modern (Topik 1-20) ====================
+
+npm run pipeline -- --topic "Nicolas Fouquet & Louis XIV: Pesta megah yang berakhir dengan penjara seumur hidup (Hukum 1: Never Outshine the Master)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Otto von Bismarck: Rahasia memanipulasi emosi musuh agar mereka menyerang terlebih dahulu" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Julius Caesar & Brutus: Mengapa orang terdekat adalah ancaman terbesar dalam politik korporasi" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Thomas Edison vs Nikola Tesla: Sisi gelap pencurian kredit kerja dan bagaimana sejarah melupakan si genius (Hukum 7)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Alexander Agung di Gurun Gedrosia: Seni berpura-pura tidak peduli untuk meruntuhkan mental lawan (Hukum 36)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cosimo de' Medici: Mengapa menyembunyikan kekayaan dan berpura-pura bodoh justru menyelamatkan dinastinya" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Abraham Lincoln & Teater Perang: Strategi mengirim sinyal palsu untuk menyembunyikan niat militer yang sesungguhnya (Hukum 3)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cleopatra & Mark Antony: Seni menggunakan pesona psikologis untuk mengendalikan jenderal perang terkuat" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Napoleon Bonaparte di Rusia: Ambisi buta yang melupakan batasan dan memicu kehancuran total (Hukum 47)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Pangeran Talleyrand: Pria yang menguasai rahasia kelam setiap diplomat di Eropa (Hukum 33: Thumbscrew)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Raja Louis XI (The Spider King): Mengapa menjual keuntungan jauh lebih efektif daripada meminta belas kasihan (Hukum 13)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Gengis Khan & Perang Psikologis: Menyebarkan rumor mengerikan untuk menaklukkan kota sebelum pasukan tiba" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Catherine the Great: Bagaimana seorang imigran Jerman merebut tahta Rusia menggunakan reputasi (Hukum 5)" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Niccolò Machiavelli & Cesare Borgia: Realitas pahit di balik penulisan buku The Prince" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Sun Tzu & Strategi Tanpa Bertempur: Implementasi taktik The Art of War dalam negosiasi bisnis modern" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kaisar Augustus: Seni membangun kekaisaran dengan berpura-pura tetap mempertahankan sistem republik" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Marie Antoinette: Bagaimana ketidakpedulian terhadap opini publik memicu revolusi dan hukuman mati" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Winston Churchill & Tirai Besi: Retorika tajam sebagai senjata politik mengubah arah Perang Dingin" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Qin Shi Huang: Pencarian keabadian dan paranoid akut yang justru menghancurkan dinastinya sendiri" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Joan of Arc: Bagaimana aura spiritual dan keyakinan mutlak bisa menggerakkan seluruh pasukan Prancis" --language id --duration 500 --type "Tokoh Sejarah, Politik, & Tirani Modern" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 2: Intrik Korporat, Kantor, & Karier Modern (Topik 21-40) ====================
+
+npm run pipeline -- --topic "The Toxic Boss: Mengapa atasan yang tidak kompeten sering kali menjadi yang paling berbahaya jika dilawan" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Sprezzatura di Kantor: Seni menyelesaikan proyek raksasa dengan kesan tanpa usaha agar terlihat genius (Hukum 24)" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Silent Achiever Trap: Mengapa bekerja keras diam-diam di pojokan kantor justru membuat Anda mudah digantikan" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Selective Honesty: Taktik sengaja mengakui kesalahan kecil demi memenangkan kepercayaan mutlak untuk proyek besar" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Surrender Tactic: Mengalah pada perdebatan sepele di awal rapat untuk mengamankan keputusan krusial di akhir" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Office Gossip Network: Cara membaca tombol rahasia (thumbscrew) rekan kerja tanpa ikut bergosip" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Credit Stealer: Bagaimana melindungi ide cemerlang Anda dari rekan kerja yang gemar mencuri panggung" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Never Appear Too Perfect: Mengapa sesekali menunjukkan kelemahan kecil di depan tim membuat Anda lebih disukai" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Power of No: Mengapa selalu berkata Ya kepada atasan justru menurunkan nilai tawar profesional Anda" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Psychological Safety vs Courtier: Menavigasi batas tipis antara memberikan kritik jujur dan menjaga ego manajemen" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Ghost Protocol: Strategi mengundurkan diri (resign) yang elegan namun meninggalkan lubang besar yang tak tergantikan" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Anatomi Politik Meeting: Membaca gerak-gerik tubuh dan arah koalisi di dalam ruang rapat korporat" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Mentor's Shadow: Tahu kapan harus belajar dari senior, dan tahu kapan harus keluar dari bayang-bayang mereka" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Reputation Lockdown: Apa yang harus dilakukan dalam 24 jam pertama ketika reputasi profesional Anda diserang" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Art of Asking for Help: Mengapa membingkai bantuan sebagai keuntungan bersama (self-interest) selalu berhasil" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Emotional Isolation: Seni mengendalikan ekspresi wajah di bawah tekanan interogasi performa kerja" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Boundary Master: Cara menetapkan batasan kerja tanpa terlihat malas di mata perusahaan" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Consultant’s Trick: Mengapa menyajikan tiga opsi (di mana dua di antaranya buruk) selalu membuat opsi Anda dipilih" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Corporate Gaslighting: Cara mengenali dan menetralisir manipulasi psikologis di lingkungan kerja profesional" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Fast Track Myth: Analisis mengapa karyawan berkinerja terbaik justru sering tertahan di posisi yang sama" --language id --duration 500 --type "Intrik Korporat, Kantor, & Karier Modern" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 3: Psikologi Kognitif & Sains Kekuasaan (Topik 41-60) ====================
+
+npm run pipeline -- --topic "Naive Realism: Mengapa berdebat secara logika dengan manusia adalah hal paling sia-sia menurut sains (Hukum 9)" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Prefrontal Medial Pain: Mengapa otak memproses kerusakan reputasi sama seperti rasa sakit fisik" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Ben Franklin Effect: Trik psikologis di mana seseorang akan lebih menyukai Anda setelah mereka melakukan kebaikan untuk Anda" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Scarcity Principle: Mengapa menarik diri dari interaksi sosial secara berkala justru meningkatkan nilai Anda (Hukum 16)" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cognitive Dissonance: Bagaimana memanipulasi keyakinan seseorang dengan memanfaatkan rasa bersalah mereka" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Halo Effect: Mengapa penampilan fisik dan bahasa tubuh menentukan 90% penilaian kompetensi Anda dalam 3 detik" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Crush Your Enemy Totally (Sains): Mengapa memaafkan setengah-setengah dalam konflik justru menyisakan dendam sisa" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Asch Conformity Experiment: Bagaimana tekanan kelompok memaksa orang pintar membuat keputusan bodoh" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Dark Triad Personality: Mengupas ciri-ciri Narsisisme, Machiavellianisme, dan Psikopati di lingkungan sosial" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Power of Silence: Mengapa orang yang berbicara lebih sedikit selalu terlihat lebih berkuasa dan mengintimidasi (Hukum 4)" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Anchoring Bias: Cara mengunci angka atau persepsi pertama dalam negosiasi gaji agar Anda tidak rugi" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Illusion of Control: Mengapa membiarkan lawan bicara merasa memegang kendali adalah taktik kontrol terbaik" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Hyperbolic Discounting: Bagaimana memanipulasi orang lain dengan menawarkan keuntungan kecil instan vs keuntungan besar nanti" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Bystander Effect: Mengapa meminta bantuan ke kerumunan selalu gagal, dan cara mengatasinya dengan menunjuk satu orang" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Zebra Mimicry: Psikologi membaur dengan kelompok (conformity) sebelum Anda melakukan gebrakan radikal" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Status Anxiety: Bagaimana industri modern mengeksploitasi rasa takut manusia akan penurunan kelas sosial" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Pygmalion Effect: Cara memanfaatkan ekspektasi tinggi untuk mengendalikan produktivitas tim Anda" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mirroring Technique: Neurosains di balik sel cermin (mirror neurons) untuk membangun kedekatan instan dengan target" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Authority Bias: Eksperimen Milgram dan mengapa manusia sangat patuh pada simbol kekuasaan (seragam, gelar)" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Loss Aversion: Mengapa manusia lebih takut kehilangan $100 daripada bersemangat mendapatkan $100, dan cara memanfaatkannya" --language id --duration 500 --type "Psikologi Kognitif & Sains Kekuasaan" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 4: Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop (Topik 61-80) ====================
+
+npm run pipeline -- --topic "The Hollywood Meat Grinder: Pengalaman Robert Greene di industri hiburan yang menginspirasi lahirnya 48 Aturan Kekuasaan" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Streaming Wars: Taktik lisensi agresif Netflix vs Disney menggunakan Hukum 15 (Crush the Enemy)" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Anatomi Cancel Culture: Bagaimana sebuah reputasi yang dibangun 20 tahun bisa runtuh dalam 20 menit (Hukum 5)" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Ghostwriter Syndicate: Kisah para pembuat karya bayangan di balik nama-nama besar dunia" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Boyband Exploitation: Kontrak seumur hidup dan kontrol psikologis ekstrem di balik industri musik global" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Algorithm Mastery: Bagaimana platform media sosial memanipulasi perhatian Anda menggunakan variable reward schedule" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Celebrity Feuds as Marketing: Mengapa perseteruan publik antar artis sering kali merupakan rekayasa demi atensi (Hukum 6)" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Art of the Teaser: Bagaimana industri film menahan informasi penting (withholding) demi membangun rasa penasaran" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cult of Personality: Struktur psikologis di balik pembangunan figur influencer yang memiliki pengikut fanatik" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Creative Director Playbook: Seni menolak ide klien secara halus tanpa merusak hubungan bisnis" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Intellectual Property Wars: Kisah perebutan hak paten karakter komik terkenal yang menghancurkan pencipta aslinya" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Non-Disclosure Agreement (NDA): Bagaimana secarik kertas digunakan untuk membungkam kebenaran di industri teknologi" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Micro-Influencer Exploitation: Mengapa agensi besar lebih suka menggunakan ratusan kreator kecil daripada satu kreator raksasa" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Rebrand Strategy: Seni menghapus masa lalu yang kelam dan membangun identitas publik baru dari nol" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Trend Jacking Matrix: Cara mengeksploitasi momentum viral tanpa terlihat seperti ikut-ikutan murahan" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Behind the Red Carpet: Politik penempatan posisi duduk dan hierarki kekuasaan di acara penghargaan formal" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Spotify Paradox: Bagaimana kurasi playlist mengendalikan hidup dan matinya karier seorang musisi independen" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Shadowbanning Architecture: Sisi gelap moderasi konten yang membungkam suara tanpa pemberitahuan resmi" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Launch Formula: Strategi menciptakan kelangkaan buatan (artificial scarcity) saat merilis produk digital" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Attention Merchant: Mengapa di era modern, atensi jauh lebih berharga daripada modal uang tunai" --language id --duration 500 --type "Sisi Gelap Industri Kreatif, Hollywood, & Kultur Pop" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 5: Analogi Makro, Teori Permainan, & Filsafat (Topik 81-100) ====================
+
+npm run pipeline -- --topic "The Chessboard Universe: Mengapa pemain amatir melihat bidak, sedangkan pemain master melihat pola tiga langkah ke depan" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Insulation Principle: Kekuasaan sebagai arus listrik; cara memegangnya tanpa tersengat (Hukum 30)" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Social Chameleon: Evolusi biologis hewan yang menyamar sebagai strategi bertahan hidup manusia di perkotaan" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Fortress Fallacy: Mengapa mengisolasi diri saat menghadapi masalah justru membuat Anda menjadi sasaran empuk (Hukum 18)" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Ocean Pacing: Belajar dari ombak; seni maju dengan bertenaga namun tahu kapan harus surut menarik diri" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Iceberg Theory of Communication: Mengapa 90% maksud sebenarnya harus disembunyikan di bawah permukaan air kata-kata" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Crab Mentality: Analisis sosiologis mengapa lingkaran sosial terdekat sering kali menarik Anda ke bawah saat Anda sukses" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Paradox of Choice: Mengapa membatasi pilihan opsi kepada orang lain justru membuat mereka merasa lebih merdeka" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Gravity of Power: Mengapa kekuasaan cenderung mengumpul pada satu titik dan bagaimana menarik massanya ke arah Anda" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Mirror Demon: Mengapa membalas perlakuan orang lain dengan tindakan yang sama persis bisa melumpuhkan mental mereka" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Vacuum Strategy: Seni mengosongkan ruang ego Anda agar orang lain terdorong untuk mengisinya dengan rahasia mereka" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Predator Response: Mengapa bersikap terlalu defensif saat dituduh justru membuat Anda terlihat bersalah di mata publik" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Balance Beam: Menavigasi hidup antara menjadi terlalu baik hingga diinjak, atau terlalu kejam hingga dikudeta" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Trojan Horse of Generosity: Menggunakan hadiah atau kebaikan tanpa pamrih sebagai alat pembuka benteng pertahanan lawan" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Sunk Cost Fallacy in Relationships: Mengapa manusia bertahan pada investasi emosional yang merugi, dan cara memutusnya" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Architect vs The Builder: Mengapa konseptor strategi selalu dibayar lebih mahal daripada eksekutor lapangan" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Entropy of Organization: Mengapa sebuah tim kerja tanpa aturan ketat akan selalu bergerak menuju kekacauan secara alami" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Puppetmaster Illusion: Seni mengendalikan keputusan kelompok tanpa pernah sekali pun terlihat berdiri di depan panggung" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Zero-Sum Game Myth: Cara mengubah persaingan kantor yang saling menjatuhkan menjadi kolaborasi yang menguntungkan Anda" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "The Final Law: Mengapa aturan terbesar dari semua hukum kekuasaan adalah kemampuan untuk membuang semua aturan tersebut saat situasi mendesak" --language id --duration 500 --type "Analogi Makro, Teori Permainan, & Filsafat" --tone inspirational --audience general --watch
+
+# ==================== KATEGORI 1: Psikologi & Perilaku Manusia (Topik 1-20) ====================
+
+npm run pipeline -- --topic "Mengapa Orang Pintar Sering Membuat Keputusan Bodoh? — Psikologi di balik intelligence trap dan cara menghindarinya" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kesalahan Fatal yang Membuat Anda Terlihat Lemah di Mata Orang Lain — Bahasa tubuh dan sinyal halus yang tanpa sadar Anda kirimkan" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membaca Pikiran Seseorang Hanya dari Matanya — Teknik eye-accessing cues dari Neuro-Linguistic Programming (NLP)" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Lebih Mudah Marah ke Orang Terdekat? — Psikologi displaced aggression dan cara mengendalikannya" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Trik Psikologis untuk Membuat Siapa Pun Menyukai Anda dalam 5 Menit — Teknik mirroring dan active listening yang ampuh" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tanda-Tanda Anda Sedang Dimanipulasi Tanpa Sadar — Gaslighting, guilt-tripping, dan taktik manipulasi halus lainnya" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Otak Kita Lebih Mudah Mengingat Hal Buruk daripada Hal Baik? — Negativity bias dan cara melatih otak untuk lebih positif" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kebiasaan Kecil yang Membuat Anda Terlihat Tidak Profesional — 5 hal sepele yang merusak kredibilitas Anda di depan umum" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menghadapi Orang yang Selalu Merasa Benar — Strategi komunikasi untuk menghadapi kepribadian rigid tanpa konflik" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Semakin Tua Kita, Semakin Cepat Waktu Berlalu? — Neurosains di balik persepsi waktu dan cara memperlambatnya" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Terjadi pada Otak Saat Anda Overthinking? — Efek rumination terhadap kesehatan mental dan cara menghentikannya" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Seni Menolak dengan Elegan Tanpa Membuat Hubungan Rusak — Teknik assertive communication yang jarang diajarkan" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Sering Merasa Iri dengan Kesuksesan Orang Lain? — Psikologi social comparison dan cara mengubahnya menjadi motivasi" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mengetahui Seseorang Berbohong Tanpa Poligraf — 7 tanda mikro-ekspresi dan bahasa tubuh yang tidak bisa dipalsukan" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Takut Gagal Padahal Gagal Itu Normal? — Atelophobia dan cara membangun growth mindset" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Trik Psikologis untuk Mengakhiri Pertengkaran dalam 30 Detik — Teknik pause and reflect yang mengubah dinamika konflik" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Orang yang Pendiam Justru Paling Berbahaya? — Kekuatan observasi dan strategi di balik kepribadian introver" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membangun Kepercayaan Diri Instan Sebelum Presentasi — Teknik power posing dan visualisasi positif" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Selalu Menunda Pekerjaan Padahal Tahu Itu Buruk? — Psikologi procrastination dan trik 5-second rule untuk mengatasinya" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Membuat Seseorang Sulit Berubah Meskipun Sudah Tahu Salah? — Cognitive dissonance dan ego yang menghalangi pertumbuhan" --language id --duration 500 --type "Psikologi & Perilaku Manusia" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 2: Karir, Produktivitas & Sukses (Topik 21-40) ====================
+
+npm run pipeline -- --topic "Kesalahan #1 yang Membuat Karier Anda Mandek di Usia 30 — Jebakan comfort zone yang jarang disadari" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Rahasia Produktivitas Orang yang Bekerja 4 Jam tapi Hasilnya 2x Lipat — Teknik Pareto Principle dan deep work" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Negosiasi Gaji yang Bikin Atasan Tidak Bisa Menolak — Strategi berbasis data dan psikologi" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tanda-Tanda Anda Harus Segera Keluar dari Pekerjaan Sekarang — Red flags di tempat kerja yang sering diabaikan" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Lulusan Cumlaude Sering Kalah Saing dengan Mahasiswa Biasa? — Soft skills vs hard skills dalam dunia kerja nyata" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membangun Personal Branding dari Nol dalam 30 Hari — Panduan praktis untuk profesional muda" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kesalahan Fatal Saat Membuat CV yang Bikin HRD Langsung Tolak — 5 hal yang membuat CV Anda masuk folder rejected" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Rahasia Networking yang Efektif untuk Introvert — Cara membangun koneksi tanpa harus pandai bergaul" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Bekerja Keras Tidak Cukup di Era Modern? — Pentingnya strategic thinking dan visibility di tempat kerja" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+
+
+npm run pipeline -- --topic "Apa yang Dilakukan Orang Sukses di 1 Jam Pertama Setelah Bangun Tidur? — Rutinitas pagi para CEO dan tokoh dunia" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Orang dengan Banyak Kegagalan Justru Lebih Sukses? — Pola pikir resilience dan belajar dari kesalahan" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menjawab Pertanyaan Sulit Saat Interview Kerja — Teknik STAR method dan framing jawaban" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tanda-Tanda Anda Sedang Dijebak oleh Rekan Kerja — Office politics dan cara melindungi diri" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Gaji Tinggi Tidak Selalu Membawa Kebahagiaan? — Psikologi hedonic treadmill dan makna kesuksesan sejati" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Minta Kenaikan Jabatan Tanpa Terlihat Sombong — Seni self-advocacy di tempat kerja" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kebiasaan yang Membuat Anda Terlihat Lebih Kompeten dari yang Sebenarnya — Sprezzatura atau seni terlihat berbakat tanpa usaha" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Multitasking Itu Bohong dan Merusak Otak Anda — Neurosains di balik task-switching dan cara fokus" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menemukan Passion yang Sebenarnya Bukan Sekadar Hobi — Panduan ikigai untuk menemukan tujuan hidup" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Harus Dilakukan Saat Ide Kreatif Anda Dicuri Orang Lain? — Strategi menghadapi credit stealer dengan elegan" --language id --duration 500 --type "Karir, Produktivitas & Sukses" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 3: Keuangan, Investasi & Bisnis (Topik 41-55) ====================
+
+npm run pipeline -- --topic "Kesalahan Keuangan #1 yang Membuat Orang Miskin Sepanjang Hidup — Pola pikir scarcity mindset vs abundance mindset" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Mulai Investasi dengan Modal Rp 100.000 — Panduan micro-investing untuk pemula" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Orang Kaya Tidak Pernah Menyimpan Uang di Bank? — Strategi asset allocation yang jarang diketahui" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Bisnis Sampingan dengan Modal Kecil yang Masih Relevan di 2026 — 5 ide usaha low-risk high-reward" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menghindari Jebakan Utang Konsumtif yang Menjerat Generasi Muda — Buy now pay later dan dampaknya pada keuangan" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Rahasia Warren Buffett yang Tidak Pernah Diajarkan di Sekolah — Prinsip value investing untuk pemula" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Gaya Hidup Hemat Justru Membuat Anda Lebih Kaya? — Perbedaan frugal living vs pelit" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Negosiasi Harga agar Tidak Pernah Rugi — Teknik anchoring dan BATNA dalam tawar-menawar" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Investasi Apa yang Paling Aman untuk Pemula di 2026? — Reksadana, emas, atau properti? Analisis perbandingan" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Banyak Orang Gagal dalam Bisnis di Tahun Pertama? — 5 penyebab utama startup failure dan cara menghindarinya" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membaca Laporan Keuangan Tanpa Latar Belakang Akuntansi — Panduan sederhana untuk financial literacy" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa Itu FIRE (Financial Independence, Retire Early) dan Bagaimana Mencapainya? — Gerakan early retirement yang sedang tren" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Uang Tidak Bisa Membeli Kebahagiaan, Tapi Kemiskinan Bisa Membeli Penderitaan? — Filosofi keuangan dan kesejahteraan mental" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menghasilkan Uang dari Hobi Tanpa Jadi Influencer — Monetisasi skill dan passion di era digital" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Dilakukan Orang Kaya Saat Pasar Sedang Jatuh? — Strategi contrarian investing dan psikologi pasar" --language id --duration 500 --type "Keuangan, Investasi & Bisnis" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 4: Teknologi, AI & Masa Depan (Topik 56-70) ====================
+
+npm run pipeline -- --topic "Pekerjaan yang Akan Punah dalam 5 Tahun Akibat AI — 10 profesi paling terancam dan cara bertahan" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menggunakan AI untuk Meningkatkan Produktivitas 10x Lipat — Prompt engineering dan tools AI yang wajib dicoba" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa ChatGPT Tidak Akan Pernah Menggantikan Manusia Sepenuhnya — Batasan AI dan keunggulan emotional intelligence" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Teknologi Masa Depan yang Akan Mengubah Hidup Anda dalam 10 Tahun — Quantum computing, biotech, dan space exploration" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Melindungi Data Pribadi dari Hacker di Era Digital — Cybersecurity dasar untuk pengguna awam" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Smartphone Baru Tidak Seeksiting Dulu? — Analisis tech plateau dan diminishing returns" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa Itu Web3 dan Mengapa Anda Perlu Peduli? — Penjelasan sederhana tentang blockchain, crypto, dan metaverse" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Membuat Konten Viral dengan Bantuan AI Tanpa Terdeteksi — Etika dan strategi penggunaan AI untuk kreator konten" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Semakin Sulit Fokus di Era Digital? — Dampak attention economy terhadap otak manusia" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Gadget yang Wajib Dimiliki di 2026 agar Tidak Ketinggalan Zaman — Review dan rekomendasi teknologi terbaru" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menghasilkan Uang dari AI Tanpa Harus Jago Coding — 5 ide bisnis berbasis AI untuk pemula" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Teknologi Tidak Selalu Membawa Kemajuan? — Sisi gelap inovasi dan dampak sosialnya" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Terjadi Jika AI Mulai Menciptakan AI Lain? — Konsep recursive self-improvement dan singularity" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Menggunakan YouTube Analytics untuk Tumbuh 2x Lebih Cepat — Data-driven strategy untuk kreator konten" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Video Pendek (Shorts) Menguasai YouTube di 2026? — Strategi algoritma dan tips memanfaatkannya" --language id --duration 500 --type "Teknologi, AI & Masa Depan" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 5: Sains, Misteri & Fakta Unik (Topik 71-85) ====================
+
+npm run pipeline -- --topic "5 Misteri Ilmiah yang Hingga Kini Belum Terpecahkan — Dari dark matter hingga consciousness" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Fakta Aneh tentang Tubuh Manusia yang Tidak Diajarkan di Sekolah — 10 hal mengejutkan tentang anatomi Anda" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Terjadi Jika Anda Masuk ke Lubang Hitam? — Spaghettification dan teori fisika kuantum yang membingungkan" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Bermimpi? Teori Terbaru dari Neurosains — Fungsi mimpi dalam memori dan kreativitas" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Fakta Mengejutkan tentang Luar Angkasa yang Terasa Seperti Fiksi Ilmiah — Dari exoplanet hingga multiverse" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Warna Tidak Benar-Benar Ada di Dunia Nyata? — Ilmu di balik persepsi warna dan qualia" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Membuat Sesuatu Menjadi Hidup? — Definisi kehidupan dan kemungkinan kehidupan di luar Bumi" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "5 Penemuan Ilmiah yang Terjadi Secara Tidak Sengaja — Dari penicillin hingga microwave" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Tidak Bisa Mengingat Kenangan Masa Kecil? — Childhood amnesia dan cara otak menyimpan memori" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Fakta Aneh tentang Hewan yang Akan Membuat Anda Terkejut — Perilaku unik hewan yang jarang diketahui" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Terjadi pada Tubuh Saat Kita Mati? — Proses biologis dan near-death experience" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Waktu Terasa Berbeda di Tempat Berbeda? — Teori relativitas Einstein yang sederhana" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Cara Kerja Obat-obatan di Dalam Tubuh — Perjalanan molekul obat dari masuk hingga sembuh" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Kita Sering Merasa Pernah Mengalami Sesuatu Padahal Belum Pernah? — Déjà vu dan penjelasan ilmiahnya" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Fakta tentang Otak yang Akan Mengubah Cara Anda Berpikir — 5 mitos dan fakta tentang organ paling kompleks di tubuh" --language id --duration 500 --type "Sains, Misteri & Fakta Unik" --tone inspirational --audience general --watch
+
+
+# ==================== KATEGORI 6: Sejarah, Tokoh & Peristiwa Besar (Topik 86-100) ====================
+
+npm run pipeline -- --topic "Kisah di Balik Kejatuhan Kerajaan Terbesar dalam Sejarah — Pelajaran dari Roma, Ottoman, dan Mongol" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tokoh Sejarah yang Dianggap Jahat Padahal Sebenarnya Baik — Membongkar narasi sejarah yang bias" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Peristiwa Sejarah yang Hampir Mengubah Dunia Secara Total — What-if scenario dari momen-momen kritis" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Perang Dunia III Belum Terjadi Padahal Semua Orang Takut? — Politik deterrence dan keseimbangan kekuatan" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kisah Hidup Tokoh Sukses yang Gagal di Awal Karier — Dari Abraham Lincoln hingga Walt Disney" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Misteri Hilangnya Peradaban Maya yang Masih Misterius — Teori-teori di balik kejatuhan peradaban maju" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Terjadi Saat Bom Atom Dijatuhkan di Hiroshima dan Nagasaki? — Kesaksian dan dampak yang masih terasa hingga kini" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tokoh Perempuan yang Mengubah Dunia Tapi Jarang Dibahas — Dari Hypatia hingga Rosalind Franklin" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kisah Penjelajah yang Hilang dan Tidak Pernah Ditemukan — Misteri ekspedisi yang lenyap tanpa jejak" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Mengapa Perang Dingin Bisa Berakhir Tanpa Pertempuran? — Diplomasi, ekonomi, dan tekanan politik yang efektif" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Sejarah Singkat Uang: Dari Barter hingga Bitcoin — Evolusi sistem keuangan manusia" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Kisah di Balik Penemuan yang Mengubah Dunia — Dari roda hingga internet, siapa dan bagaimana" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Peristiwa Sejarah yang Terlupakan Padahal Sangat Penting — Momen-momen underrated yang membentuk dunia modern" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Tokoh Kontroversial yang Sebenarnya Visioner — Dari Nikola Tesla hingga Elon Musk, menilai ulang warisan mereka" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch
+
+npm run pipeline -- --topic "Apa yang Bisa Kita Pelajari dari Keruntuhan Peradaban Masa Lalu? — Pola-pola kehancuran dan cara menghindarinya" --language id --duration 500 --type "Sejarah, Tokoh & Peristiwa Besar" --tone inspirational --audience general --watch

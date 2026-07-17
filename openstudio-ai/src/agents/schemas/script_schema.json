@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Script Output Schema",
+  "type": "object",
+  "required": ["title", "hook", "sections", "paragraphs", "fullScript", "wordCount", "estimatedDuration", "tone", "seoOptimizedTitle", "metadata"],
+  "properties": {
+    "title": { "type": "string" },
+    "hook": { "type": "string" },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "title", "content", "estimatedDuration", "order", "confidence", "reasoning"],
+        "properties": {
+          "type": { "type": "string", "enum": ["hook", "intro", "body", "outro", "cta"] },
+          "title": { "type": "string" },
+          "content": { "type": "string" },
+          "estimatedDuration": { "type": "number" },
+          "order": { "type": "integer" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "reasoning": { "type": "string" }
+        }
+      }
+    },
+    "paragraphs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "voice_text", "estimated_duration", "purpose", "emotion", "hook_strength"],
+        "properties": {
+          "id": { "type": "string" },
+          "voice_text": { "type": "string" },
+          "estimated_duration": { "type": "number" },
+          "purpose": { "type": "string", "enum": ["question", "explanation", "example", "story", "insight", "reveal", "reflection"] },
+          "emotion": { "type": "string" },
+          "hook_strength": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    },
+    "fullScript": { "type": "string" },
+    "wordCount": { "type": "integer" },
+    "estimatedDuration": { "type": "number" },
+    "tone": { "type": "string" },
+    "seoOptimizedTitle": { "type": "string" },
+    "metadata": {
+      "type": "object",
+      "required": ["agentId", "agentVersion", "generatedAt", "processingTimeMs", "librariesReferenced", "researchSummary"],
+      "properties": {
+        "agentId": { "type": "string" },
+        "agentVersion": { "type": "string" },
+        "generatedAt": { "type": "number" },
+        "processingTimeMs": { "type": "number" },
+        "librariesReferenced": { "type": "array", "items": { "type": "string" } },
+        "researchSummary": { "type": "string" }
+      }
+    }
+  }
+}
